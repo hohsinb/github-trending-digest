@@ -93,8 +93,9 @@ def fetch_readme(repo_name):
 
 
 def call_llm(prompt):
-    """调用 LLM (OpenAI 兼容) 生成日报，失败自动重试直到成功."""
+    """调用 LLM (OpenAI 兼容) 生成日报，失败自动重试，最多 5 次."""
     import time as _time
+    MAX_RETRIES = 5
     url = f"{LLM_BASE_URL}/chat/completions"
     payload = {
         "model": LLM_MODEL,
@@ -103,18 +104,30 @@ def call_llm(prompt):
         "max_tokens": 8192,
     }
     headers = {"Authorization": f"Bearer {LLM_API_KEY}", "Content-Type": "application/json"}
-    attempt = 0
-    while True:
-        attempt += 1
-        resp = requests.post(url, json=payload, headers=headers, timeout=120)
-        if resp.status_code == 200:
-            data = resp.json()
-            return data["choices"][0]["message"]["content"]
-        if resp.status_code == 400:
-            raise RuntimeError(f"LLM API error {resp.status_code}: {resp.text[:500]}")
-        delay = min(attempt * 60, 300)  # 渐进：60s → 120s → 180s → 240s → 300s (封顶)
-        print(f"  LLM {resp.status_code}, {delay}s 后重试 (第 {attempt} 次)...")
-        _time.sleep(delay)
+    for attempt in range(1, MAX_RETRIES + 1):
+        try:
+            resp = requests.post(url, json=payload, headers=headers, timeout=120)
+        except requests.exceptions.Timeout:
+            print(f"  LLM 超时 (第 {attempt}/{MAX_RETRIES} 次)")
+        except requests.exceptions.ConnectionError:
+            print(f"  LLM 连接失败 (第 {attempt}/{MAX_RETRIES} 次)")
+        else:
+            if resp.status_code == 200:
+                data = resp.json()
+                content = data["choices"][0]["message"]["content"]
+                if not content or not content.strip():
+                    print(f"  LLM 返回空内容 (第 {attempt}/{MAX_RETRIES} 次)")
+                else:
+                    return content
+            elif resp.status_code == 400:
+                raise RuntimeError(f"LLM API error 400: {resp.text[:500]}")
+            else:
+                print(f"  LLM {resp.status_code} (第 {attempt}/{MAX_RETRIES} 次)")
+        if attempt < MAX_RETRIES:
+            delay = min(attempt * 60, 300)
+            print(f"  {delay}s 后重试...")
+            _time.sleep(delay)
+    raise RuntimeError(f"LLM 调用失败：{MAX_RETRIES} 次重试后仍未成功")
 
 
 def build_prompt(repos):
@@ -241,7 +254,15 @@ def main():
 
     print("3/4 调用 LLM 生成日报...")
     prompt = build_prompt(repos)
-    newsletter = call_llm(prompt)
+    try:
+        newsletter = call_llm(prompt)
+    except RuntimeError as e:
+        print(f"  LLM 失败: {e}")
+        sys.exit(2)  # 非零退出，CI 可据此判断失败
+
+    if not newsletter or not newsletter.strip():
+        print("  LLM 返回空内容，跳过发送")
+        sys.exit(2)
 
     print("4/4 发送邮件...")
     html = render_html(newsletter)
