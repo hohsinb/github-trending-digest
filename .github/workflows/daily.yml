@@ -50,23 +50,4 @@ jobs:
           MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
 
-  ai-news-radar:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          repository: hohsinb/ai-news-radar
-          token: ${{ github.token }}
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-      - run: pip install -r requirements.txt
-      - run: python scripts/update_news.py --output-dir data --window-hours 24 --archive-days 21
-      - run: python scripts/send_email.py
-        env:
-          MAIL_USER: ${{ secrets.MAIL_USER }}
-          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
-          SMTP_HOST: ${{ secrets.SMTP_HOST }}
-
-
  

@@ -203,8 +203,11 @@ def main():
     print(f"  {len(baidu_hot)} 条")
 
     print("7/8 获取小红书热搜...")
-    rednote = fetch_rednote()
-    print(f"  {len(rednote)} 条")
+    try:
+        rednote = fetch_rednote()
+    except Exception:
+        rednote = []
+        print("  获取失败(跳过),继续发送邮件...")
 
     print("8/8 发送邮件...")
     html = build_html(news60s, date_str, toutiao, weibo, douyin, zhihu, baidu_hot, rednote)
