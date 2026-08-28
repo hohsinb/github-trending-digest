@@ -173,41 +173,48 @@ def send_email(html_body):
     print(f"邮件已发送 → {MAIL_TO}")
 
 
+def _safe(label, fn, empty):
+    """单个数据源容错：失败返回 empty 并提示，不中断整个邮件发送。
+    empty 为失败时的空值，由调用方传入，避免依赖函数名/解包约定。"""
+    try:
+        return fn()
+    except Exception as e:
+        print(f"  ⚠️ {label} 获取失败(跳过): {type(e).__name__}: {str(e)[:80]}")
+        return empty
+
+
 def main():
     for var in ("MAIL_USER", "MAIL_PASSWORD"):
         if not os.getenv(var):
             sys.exit(f"缺少环境变量: {var}")
 
     print("1/8 获取 60s 新闻简报...")
-    news60s, date_str = fetch_60s()
+    news60s, date_str = _safe("60s 简报", fetch_60s, ([], ""))
     print(f"  {len(news60s)} 条, 日期 {date_str}")
 
     print("2/8 获取头条热榜...")
-    toutiao = fetch_toutiao()
+    toutiao = _safe("头条", fetch_toutiao, [])
     print(f"  {len(toutiao)} 条")
 
     print("3/8 获取微博热搜...")
-    weibo = fetch_weibo()
+    weibo = _safe("微博", fetch_weibo, [])
     print(f"  {len(weibo)} 条")
 
     print("4/8 获取抖音热搜...")
-    douyin = fetch_douyin()
+    douyin = _safe("抖音", fetch_douyin, [])
     print(f"  {len(douyin)} 条")
 
     print("5/8 获取知乎热搜...")
-    zhihu = fetch_zhihu()
+    zhihu = _safe("知乎", fetch_zhihu, [])
     print(f"  {len(zhihu)} 条")
 
     print("6/8 获取百度热搜...")
-    baidu_hot = fetch_baidu()
+    baidu_hot = _safe("百度", fetch_baidu, [])
     print(f"  {len(baidu_hot)} 条")
 
     print("7/8 获取小红书热搜...")
-    try:
-        rednote = fetch_rednote()
-    except Exception:
-        rednote = []
-        print("  获取失败(跳过),继续发送邮件...")
+    rednote = _safe("小红书", fetch_rednote, [])
+    print(f"  {len(rednote)} 条")
 
     print("8/8 发送邮件...")
     html = build_html(news60s, date_str, toutiao, weibo, douyin, zhihu, baidu_hot, rednote)
