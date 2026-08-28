@@ -34,13 +34,15 @@ SMTP_HOST = os.getenv("SMTP_HOST") or "smtp.gmail.com"
 SMTP_PORT = int(os.getenv("SMTP_PORT") or "465")
 
 BEIJING = timezone(timedelta(hours=8))
-API_60S = "https://60s.viki.moe/v2/60s"
-API_TOUTIAO = "https://60s.viki.moe/v2/toutiao"
-API_WEIBO = "https://60s.viki.moe/v2/weibo"
-API_DOUYIN = "https://60s.viki.moe/v2/douyin"
-API_ZHIHU = "https://60s.viki.moe/v2/zhihu"
-API_BAIDU = "https://60s.viki.moe/v2/baidu/hot"
-API_REDNOTE = "https://60s.viki.moe/v2/rednote"
+# 自部署 60s (Cloudflare Workers) — 避免官方 60s.viki.moe 封 GitHub Actions 机器IP(403)
+API_BASE = os.getenv("API_BASE", "https://60s-yang.60s-api.workers.dev")
+API_60S = f"{API_BASE}/v2/60s"
+API_TOUTIAO = f"{API_BASE}/v2/toutiao"
+API_WEIBO = f"{API_BASE}/v2/weibo"
+API_DOUYIN = f"{API_BASE}/v2/douyin"
+API_ZHIHU = f"{API_BASE}/v2/zhihu"
+API_BAIDU = f"{API_BASE}/v2/baidu/hot"
+API_REDNOTE = f"{API_BASE}/v2/rednote"
 
 NUMS = "①②③④⑤⑥⑦⑧⑨⑩"
 
