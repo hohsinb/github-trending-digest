@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup
 # ── 配置（全部从环境变量读取） ──
 LLM_API_KEY = os.getenv("LLM_API_KEY", "")
 LLM_BASE_URL = os.getenv("LLM_BASE_URL") or "https://apihub.agnes-ai.com/v1"
-LLM_MODEL = os.getenv("LLM_MODEL") or "agnes-2.0-flash"
+LLM_MODEL = os.getenv("LLM_MODEL") or "agnes-2.5-flash"
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN", "")
 MAIL_USER = os.getenv("MAIL_USER", "")
 MAIL_PASSWORD = os.getenv("MAIL_PASSWORD", "")
