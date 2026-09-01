@@ -21,6 +21,16 @@ jobs:
           MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           GITHUB_TOKEN: ${{ github.token }}
+      - name: Persist push history (dedup memory)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git add recent_pushed.json
+          if git diff --cached --quiet; then echo "history unchanged"; else git commit -m "chore: update pushed history" && git push; fi
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
 
   news-digest:
     runs-on: ubuntu-latest

@@ -28,9 +28,9 @@ SMTP_PORT = int(os.getenv("SMTP_PORT") or "465")
 BEIJING = timezone(timedelta(hours=8))
 
 
-def scrape_trending(n=20):
-    """抓取 GitHub Trending 周榜前 n 个候选(池子放大,供研究价值筛选取Top10)."""
-    url = "https://github.com/trending?since=weekly"
+def scrape_trending(n=30):
+    """抓取 GitHub Trending 今日榜前 n 候选(池子放大,供'排除已推/老经典'后挑Top10)."""
+    url = "https://github.com/trending?since=daily"
     resp = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=15)
     resp.raise_for_status()
     soup = BeautifulSoup(resp.text, "html.parser")
@@ -112,14 +112,49 @@ def fetch_repo_meta(repo_name):
     return {"forks": 0, "pushed_at": "", "created_at": ""}
 
 
-def research_value_score(r):
-    """本周新火评: 本周新增star(核心,星少无妨) 0.5 + 新项目created_at 0.35 + 近期活跃 0.15.
-    经典老项目(创建>3年)即使高星也降权,避免"复习经典";星少但本周爆发的新项目得分高.返回0~1."""
-    # 本周新增 star(w=周新增)——核心,星少无妨
-    weekly_new = int(str(r.get("today_stars", "0")).replace(",", "") or 0)
-    new_score = min(weekly_new / 5000, 1.0)  # 满5000新增封顶
+HISTORY_FILE = "recent_pushed.json"
+HISTORY_DAYS = 5
 
-    # 项目年龄: created_at 越新越加分,老经典强降权
+
+def _history_path():
+    return os.path.join(os.path.dirname(os.path.abspath(__file__)), HISTORY_FILE)
+
+
+def load_recent_pushed():
+    """读取最近 HISTORY_DAYS 天推送过的仓库名集合(去重用).文件不存在/损坏返回空."""
+    try:
+        with open(_history_path(), encoding="utf-8") as f:
+            data = json.load(f)
+    except Exception:
+        return set()
+    recent = set()
+    for names in data.values():
+        recent.update(names)
+    return recent
+
+
+def save_recent_pushed(names):
+    """写入今天的推送名单,滚动只保留最近 HISTORY_DAYS 天."""
+    try:
+        with open(_history_path(), encoding="utf-8") as f:
+            data = json.load(f)
+    except Exception:
+        data = {}
+    today = datetime.now(BEIJING).strftime("%Y-%m-%d")
+    data[today] = list(names)
+    if len(data) > HISTORY_DAYS:  # ISO 日期字典序=时间序,删最旧
+        for old in sorted(data.keys())[:-HISTORY_DAYS]:
+            del data[old]
+    with open(_history_path(), "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+
+
+def research_value_score(r):
+    """今日新火评: 今日新增star(核心,星少无妨)0.7 + 新项目created近0.2 + 近期活跃0.1.
+    老经典(created>2年)已在过滤层剔除,这里只细分: 今日新增越多、创建越新、越活跃越靠前."""
+    today_new = int(str(r.get("today_stars", "0")).replace(",", "") or 0)
+    new_score = min(today_new / 3000, 1.0)  # 单日新增3000封顶
+
     age_years = 99
     if r.get("created_at"):
         try:
@@ -127,9 +162,8 @@ def research_value_score(r):
             age_years = (datetime.now(timezone.utc) - created).days / 365.25
         except Exception:
             pass
-    created_score = 1.0 if age_years < 1 else (0.8 if age_years < 2 else (0.5 if age_years < 4 else 0.2))
+    created_score = 1.0 if age_years < 0.5 else (0.7 if age_years < 1.5 else 0.5)
 
-    # 近期活跃: pushed_at 距今,别推已死的
     days = 999
     if r.get("pushed_at"):
         try:
@@ -139,7 +173,7 @@ def research_value_score(r):
             pass
     active = 1.0 if days < 14 else (0.8 if days < 60 else 0.4)
 
-    return round(0.5 * new_score + 0.35 * created_score + 0.15 * active, 4)
+    return round(0.7 * new_score + 0.2 * created_score + 0.1 * active, 4)
 
 
 def call_llm(prompt):
@@ -293,30 +327,49 @@ def main():
     if errors:
         sys.exit("\n".join(errors))
 
-    print("1/4 抓取 GitHub Trending 周榜候选...")
+    print("1/5 抓取 GitHub Trending 今日榜候选...")
     repos = scrape_trending()
     print(f"  获取到 {len(repos)} 个候选")
 
-    print("2/4 获取 meta(fork/活跃) + README...")
+    print("2/5 读取近期已推名单(去重)...")
+    recent = load_recent_pushed()
+    print(f"  近期已推 {len(recent)} 个")
+
+    print("3/5 获取 meta(创建/活跃) + README...")
     for i, r in enumerate(repos):
         meta = fetch_repo_meta(r["name"])
         r["forks"] = meta["forks"]
         r["pushed_at"] = meta["pushed_at"]
         r["created_at"] = meta["created_at"]
         r["readme"] = fetch_readme(r["name"])
-        print(f"  [{i+1}/{len(repos)}] {r['name']} fork={r['forks']} created={r['created_at'][:7]}")
+        print(f"  [{i+1}/{len(repos)}] {r['name']} created={r['created_at'][:7] if r['created_at'] else '?'}")
 
-    print("3/4 研究价值评分,取 Top10...")
+    print("4/5 过滤(剔除已推/老经典) + 今日新增排序,取 Top10...")
+    cands = []
     for r in repos:
+        if r["name"] in recent:
+            print(f"  跳过(已推送过): {r['name']}")
+            continue
+        age_years = 99
+        if r.get("created_at"):
+            try:
+                created = datetime.fromisoformat(r["created_at"].replace("Z", "+00:00"))
+                age_years = (datetime.now(timezone.utc) - created).days / 365.25
+            except Exception:
+                pass
+        if age_years > 2.0:
+            print(f"  跳过(老经典>2年): {r['name']} ({age_years:.1f}年)")
+            continue
         r["value_score"] = research_value_score(r)
-    repos.sort(key=lambda r: r["value_score"], reverse=True)
-    repos = repos[:10]
-    print(f"  选定 {len(repos)} 个")
+        cands.append(r)
+    cands.sort(key=lambda r: r["value_score"], reverse=True)
+    sel = cands[:10]
+    print(f"  剔除 {len(repos)-len(cands)} 个, 选定 {len(sel)} 个")
 
-    print("4/4 调用 LLM 生成日报...")
-    for r in repos:
+    print("5/5 调用 LLM 生成日报...")
+    for r in sel:
         r.pop("value_score", None)  # 内部筛选分数,不给 LLM
-    prompt = build_prompt(repos)
+    prompt = build_prompt(sel)
     try:
         newsletter = call_llm(prompt)
     except RuntimeError as e:
@@ -327,9 +380,10 @@ def main():
         print("  LLM 返回空内容，跳过发送")
         sys.exit(2)
 
-    print("5/4 发送邮件...")
+    print("  发送邮件并记录本次推送...")
     html = render_html(newsletter)
     send_email(html)
+    save_recent_pushed([r["name"] for r in sel])  # 发信成功才记录,便于去重
 
     print("Done!")
 
