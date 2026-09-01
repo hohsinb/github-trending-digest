@@ -95,7 +95,7 @@ def fetch_readme(repo_name):
 
 
 def fetch_repo_meta(repo_name):
-    """API 取 fork 数 / 最近推送时间;失败返回默认,不中断."""
+    """API 取 fork / 最近推送 / 创建时间;失败返回默认,不中断."""
     url = f"https://api.github.com/repos/{repo_name}"
     headers = {"Accept": "application/vnd.github.v3+json"}
     if GITHUB_TOKEN:
@@ -104,39 +104,42 @@ def fetch_repo_meta(repo_name):
         resp = requests.get(url, headers=headers, timeout=8)
         if resp.status_code == 200:
             d = resp.json()
-            return {"forks": d.get("forks_count", 0), "pushed_at": d.get("pushed_at", "")}
+            return {"forks": d.get("forks_count", 0),
+                    "pushed_at": d.get("pushed_at", ""),
+                    "created_at": d.get("created_at", "")}
     except Exception:
         pass
-    return {"forks": 0, "pushed_at": ""}
+    return {"forks": 0, "pushed_at": "", "created_at": ""}
 
 
 def research_value_score(r):
-    """研究价值分: 活跃(近期更新) 0.5 + fork/star比(动手/围观) 0.3 + readme质量 0.2.
-    死项目(>90天没动)强降权,过滤掉"星多但死"和"营销镀金".返回 0~1."""
-    # 活跃: pushed_at 距今天数
+    """本周新火评: 本周新增star(核心,星少无妨) 0.5 + 新项目created_at 0.35 + 近期活跃 0.15.
+    经典老项目(创建>3年)即使高星也降权,避免"复习经典";星少但本周爆发的新项目得分高.返回0~1."""
+    # 本周新增 star(w=周新增)——核心,星少无妨
+    weekly_new = int(str(r.get("today_stars", "0")).replace(",", "") or 0)
+    new_score = min(weekly_new / 5000, 1.0)  # 满5000新增封顶
+
+    # 项目年龄: created_at 越新越加分,老经典强降权
+    age_years = 99
+    if r.get("created_at"):
+        try:
+            created = datetime.fromisoformat(r["created_at"].replace("Z", "+00:00"))
+            age_years = (datetime.now(timezone.utc) - created).days / 365.25
+        except Exception:
+            pass
+    created_score = 1.0 if age_years < 1 else (0.8 if age_years < 2 else (0.5 if age_years < 4 else 0.2))
+
+    # 近期活跃: pushed_at 距今,别推已死的
     days = 999
     if r.get("pushed_at"):
         try:
-            from datetime import timezone as _tz
             pushed = datetime.fromisoformat(r["pushed_at"].replace("Z", "+00:00"))
-            days = (datetime.now(_tz.utc) - pushed).days
+            days = (datetime.now(timezone.utc) - pushed).days
         except Exception:
             pass
-    active = 1.0 if days < 14 else (0.8 if days < 30 else (0.5 if days < 90 else 0.15))
+    active = 1.0 if days < 14 else (0.8 if days < 60 else 0.4)
 
-    # fork/star 比: 动手/(围观+动手), 比值越高越"有人真用真学"
-    stars = int(str(r.get("total_stars", "0")).replace(",", "") or 0)
-    forks = int(r.get("forks") or 0)
-    ratio = forks / stars if stars > 0 else 0
-    fork_score = min(ratio / 0.3, 1.0)
-
-    # readme 质量: 有实质内容 + 含架构/用法标记词 = 像真文档,非镀金
-    readme = r.get("readme", "") or ""
-    kw = sum(1 for k in ("Usage", "Install", "Getting Started", "Architecture", "API", "Example", "Docs")
-             if k.lower() in readme.lower())
-    readme_score = 1.0 if (len(readme) > 300 and kw > 0) else (0.6 if len(readme) > 100 else 0.3)
-
-    return round(0.5 * active + 0.3 * fork_score + 0.2 * readme_score, 4)
+    return round(0.5 * new_score + 0.35 * created_score + 0.15 * active, 4)
 
 
 def call_llm(prompt):
@@ -299,8 +302,9 @@ def main():
         meta = fetch_repo_meta(r["name"])
         r["forks"] = meta["forks"]
         r["pushed_at"] = meta["pushed_at"]
+        r["created_at"] = meta["created_at"]
         r["readme"] = fetch_readme(r["name"])
-        print(f"  [{i+1}/{len(repos)}] {r['name']} fork={r['forks']}")
+        print(f"  [{i+1}/{len(repos)}] {r['name']} fork={r['forks']} created={r['created_at'][:7]}")
 
     print("3/4 研究价值评分,取 Top10...")
     for r in repos:
