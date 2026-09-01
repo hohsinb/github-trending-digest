@@ -113,7 +113,7 @@ def fetch_repo_meta(repo_name):
 
 
 HISTORY_FILE = "recent_pushed.json"
-HISTORY_DAYS = 5
+HISTORY_DAYS = 14
 
 
 def _history_path():
@@ -147,6 +147,18 @@ def save_recent_pushed(names):
             del data[old]
     with open(_history_path(), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
+
+
+def _repo_age_years(r):
+    """仓库创建至今的年数,拿不到则返回99(提前过滤)."""
+    age = 99
+    if r.get("created_at"):
+        try:
+            created = datetime.fromisoformat(r["created_at"].replace("Z", "+00:00"))
+            age = (datetime.now(timezone.utc) - created).days / 365.25
+        except Exception:
+            pass
+    return age
 
 
 def research_value_score(r):
@@ -345,26 +357,40 @@ def main():
         print(f"  [{i+1}/{len(repos)}] {r['name']} created={r['created_at'][:7] if r['created_at'] else '?'}")
 
     print("4/5 过滤(剔除已推/老经典) + 今日新增排序,取 Top10...")
-    cands = []
     for r in repos:
-        if r["name"] in recent:
-            print(f"  跳过(已推送过): {r['name']}")
-            continue
-        age_years = 99
-        if r.get("created_at"):
-            try:
-                created = datetime.fromisoformat(r["created_at"].replace("Z", "+00:00"))
-                age_years = (datetime.now(timezone.utc) - created).days / 365.25
-            except Exception:
-                pass
-        if age_years > 2.0:
-            print(f"  跳过(老经典>2年): {r['name']} ({age_years:.1f}年)")
-            continue
         r["value_score"] = research_value_score(r)
-        cands.append(r)
-    cands.sort(key=lambda r: r["value_score"], reverse=True)
-    sel = cands[:10]
-    print(f"  剔除 {len(repos)-len(cands)} 个, 选定 {len(sel)} 个")
+    sel = []
+    seen = set()
+
+    def _take(pool):
+        for r in pool:
+            if r["name"] in seen:
+                continue
+            seen.add(r["name"])
+            sel.append(r)
+            if len(sel) >= 10:
+                return True
+        return False
+
+    # 第一层: 未推 + 非老经典(<=2年),最新鲜
+    strict = [r for r in repos if r["name"] not in recent and _repo_age_years(r) <= 2.0]
+    strict.sort(key=lambda r: r["value_score"], reverse=True)
+    if _take(strict):
+        print(f"  第一层已凑满 {len(sel)} 个")
+    else:
+        print(f"  第一层剩 {len(sel)} 个")
+        # 兜底1: 未推但老经典(若它今日新增又爆)放宽
+        older = [r for r in repos if _repo_age_years(r) > 2.0]
+        older.sort(key=lambda r: r["value_score"], reverse=True)
+        _take(older)
+        print(f"  放宽老经典后剩 {len(sel)} 个")
+        # 兜底2: 近期已推过的补满(宁重复不留空)
+        dup = [r for r in repos]
+        dup.sort(key=lambda r: r["value_score"], reverse=True)
+        _take(dup)
+        print(f"  复用近期已推, 最终 {len(sel)} 个")
+    sel = sel[:10]
+    print(f"  选定 {len(sel)} 个")
 
     print("5/5 调用 LLM 生成日报...")
     for r in sel:
