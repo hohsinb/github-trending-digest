@@ -116,8 +116,6 @@ def fetch_rednote(n=10):
     resp.raise_for_status()
     data = resp.json()
     items = data.get("data", [])[:n]
-    for idx, i in enumerate(items, 1):
-        print(f"  [DEBUG] rednote #{idx}: {str(i.get('title',''))[:40]} | 热度={i.get('score','')}")
     return [{"title": i["title"], "hot_desc": str(i.get("score", "")), "url": i.get("link", "")}
             for i in items]
 
