@@ -85,8 +85,18 @@ def fetch_douyin(n=10):
 
 def fetch_zhihu(n=10):
     resp = _get(API_ZHIHU, timeout=15)
+    print(f"  [DEBUG] zhihu status={resp.status_code}")
+    try:
+        data = resp.json()
+    except Exception as e:
+        print(f"  [DEBUG] zhihu json 解析失败: {e}; raw={resp.text[:300]}")
+        return []
+    print(f"  [DEBUG] zhihu keys={list(data.keys())}")
+    if "data" in data:
+        print(f"  [DEBUG] zhihu data 类型={type(data['data']).__name__}, 长度={len(data['data'])}, 首项={(data['data'][0] if data['data'] else 'EMPTY')}")
+    else:
+        print(f"  [DEBUG] zhihu 无 data 字段; 响应前200字={resp.text[:200]}")
     resp.raise_for_status()
-    data = resp.json()
     items = data.get("data", [])[:n]
     return [{"title": i["title"], "hot_desc": i.get("hot_value_desc", ""), "url": i.get("link", "")}
             for i in items]
