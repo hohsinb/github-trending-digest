@@ -28,9 +28,9 @@ SMTP_PORT = int(os.getenv("SMTP_PORT") or "465")
 BEIJING = timezone(timedelta(hours=8))
 
 
-def scrape_trending(n=10):
-    """抓取 GitHub Trending 日榜 Top N."""
-    url = "https://github.com/trending?since=daily"
+def scrape_trending(n=20):
+    """抓取 GitHub Trending 周榜前 n 个候选(池子放大,供研究价值筛选取Top10)."""
+    url = "https://github.com/trending?since=weekly"
     resp = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=15)
     resp.raise_for_status()
     soup = BeautifulSoup(resp.text, "html.parser")
@@ -70,6 +70,8 @@ def scrape_trending(n=10):
             "language": language,
             "total_stars": total_stars,
             "today_stars": today_stars,
+            "forks": 0,
+            "pushed_at": "",
             "readme": "",
         })
     return repos
@@ -90,6 +92,51 @@ def fetch_readme(repo_name):
     except Exception:
         pass
     return ""
+
+
+def fetch_repo_meta(repo_name):
+    """API 取 fork 数 / 最近推送时间;失败返回默认,不中断."""
+    url = f"https://api.github.com/repos/{repo_name}"
+    headers = {"Accept": "application/vnd.github.v3+json"}
+    if GITHUB_TOKEN:
+        headers["Authorization"] = f"token {GITHUB_TOKEN}"
+    try:
+        resp = requests.get(url, headers=headers, timeout=8)
+        if resp.status_code == 200:
+            d = resp.json()
+            return {"forks": d.get("forks_count", 0), "pushed_at": d.get("pushed_at", "")}
+    except Exception:
+        pass
+    return {"forks": 0, "pushed_at": ""}
+
+
+def research_value_score(r):
+    """研究价值分: 活跃(近期更新) 0.5 + fork/star比(动手/围观) 0.3 + readme质量 0.2.
+    死项目(>90天没动)强降权,过滤掉"星多但死"和"营销镀金".返回 0~1."""
+    # 活跃: pushed_at 距今天数
+    days = 999
+    if r.get("pushed_at"):
+        try:
+            from datetime import timezone as _tz
+            pushed = datetime.fromisoformat(r["pushed_at"].replace("Z", "+00:00"))
+            days = (datetime.now(_tz.utc) - pushed).days
+        except Exception:
+            pass
+    active = 1.0 if days < 14 else (0.8 if days < 30 else (0.5 if days < 90 else 0.15))
+
+    # fork/star 比: 动手/(围观+动手), 比值越高越"有人真用真学"
+    stars = int(str(r.get("total_stars", "0")).replace(",", "") or 0)
+    forks = int(r.get("forks") or 0)
+    ratio = forks / stars if stars > 0 else 0
+    fork_score = min(ratio / 0.3, 1.0)
+
+    # readme 质量: 有实质内容 + 含架构/用法标记词 = 像真文档,非镀金
+    readme = r.get("readme", "") or ""
+    kw = sum(1 for k in ("Usage", "Install", "Getting Started", "Architecture", "API", "Example", "Docs")
+             if k.lower() in readme.lower())
+    readme_score = 1.0 if (len(readme) > 300 and kw > 0) else (0.6 if len(readme) > 100 else 0.3)
+
+    return round(0.5 * active + 0.3 * fork_score + 0.2 * readme_score, 4)
 
 
 def call_llm(prompt):
@@ -243,16 +290,28 @@ def main():
     if errors:
         sys.exit("\n".join(errors))
 
-    print("1/4 抓取 GitHub Trending...")
+    print("1/4 抓取 GitHub Trending 周榜候选...")
     repos = scrape_trending()
-    print(f"  获取到 {len(repos)} 个仓库")
+    print(f"  获取到 {len(repos)} 个候选")
 
-    print("2/4 获取 README...")
+    print("2/4 获取 meta(fork/活跃) + README...")
     for i, r in enumerate(repos):
-        print(f"  [{i+1}/{len(repos)}] {r['name']}")
+        meta = fetch_repo_meta(r["name"])
+        r["forks"] = meta["forks"]
+        r["pushed_at"] = meta["pushed_at"]
         r["readme"] = fetch_readme(r["name"])
+        print(f"  [{i+1}/{len(repos)}] {r['name']} fork={r['forks']}")
 
-    print("3/4 调用 LLM 生成日报...")
+    print("3/4 研究价值评分,取 Top10...")
+    for r in repos:
+        r["value_score"] = research_value_score(r)
+    repos.sort(key=lambda r: r["value_score"], reverse=True)
+    repos = repos[:10]
+    print(f"  选定 {len(repos)} 个")
+
+    print("4/4 调用 LLM 生成日报...")
+    for r in repos:
+        r.pop("value_score", None)  # 内部筛选分数,不给 LLM
     prompt = build_prompt(repos)
     try:
         newsletter = call_llm(prompt)
@@ -264,7 +323,7 @@ def main():
         print("  LLM 返回空内容，跳过发送")
         sys.exit(2)
 
-    print("4/4 发送邮件...")
+    print("5/4 发送邮件...")
     html = render_html(newsletter)
     send_email(html)
 
