@@ -1,6 +1,7 @@
 # GitHub Trending 日报
 
-每天早 8 点自动推送 GitHub Trending Top 10 到邮箱，AI 深度分析。
+每天自动推送 GitHub Trending Top 10 到邮箱，AI 深度分析。
+（实际仓库含 3 个 job：**GitHub Trending** / **AI News** / **60s 新闻早报**，每天各推一封，见 `.github/workflows/daily.yml`）
 
 **永久免费**：GitHub Actions (免费) + Agnes AI (免费) + 邮箱 SMTP (免费)
 
@@ -34,7 +35,7 @@
 
 ### 3. 启用 Actions
 
-Actions → "GitHub Trending Daily" → Enable workflow → Run workflow 测试
+Actions → "Daily Digest" → Enable workflow → Run workflow 测试
 
 ## 费用
 
