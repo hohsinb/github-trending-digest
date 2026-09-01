@@ -84,22 +84,22 @@ def fetch_douyin(n=10):
 
 
 def fetch_zhihu(n=10):
-    resp = _get(API_ZHIHU, timeout=15)
-    print(f"  [DEBUG] zhihu status={resp.status_code}")
-    try:
-        data = resp.json()
-    except Exception as e:
-        print(f"  [DEBUG] zhihu json 解析失败: {e}; raw={resp.text[:300]}")
-        return []
-    print(f"  [DEBUG] zhihu keys={list(data.keys())}")
-    if "data" in data:
-        print(f"  [DEBUG] zhihu data 类型={type(data['data']).__name__}, 长度={len(data['data'])}, 首项={(data['data'][0] if data['data'] else 'EMPTY')}")
-    else:
-        print(f"  [DEBUG] zhihu 无 data 字段; 响应前200字={resp.text[:200]}")
-    resp.raise_for_status()
-    items = data.get("data", [])[:n]
-    return [{"title": i["title"], "hot_desc": i.get("hot_value_desc", ""), "url": i.get("link", "")}
-            for i in items]
+    """知乎源偶发失败/返回空,重试最多3次;知乎热榜24h有几十条,0条=抓取失败非没内容"""
+    for attempt in range(3):
+        try:
+            resp = _get(API_ZHIHU, timeout=15)
+            data = resp.json()
+        except Exception as e:
+            print(f"  知乎第{attempt+1}/3次请求异常: {e}")
+            time.sleep(2)
+            continue
+        if "data" in data and data["data"]:
+            items = data["data"][:n]
+            return [{"title": i["title"], "hot_desc": i.get("hot_value_desc", ""), "url": i.get("link", "")}
+                    for i in items]
+        print(f"  知乎第{attempt+1}/3次 data 为空: code={data.get('code')} msg={data.get('message')}")
+        time.sleep(2)
+    return []
 
 
 def fetch_baidu(n=10):
@@ -127,6 +127,10 @@ def _section(name, color, icon, items, show_hot=True):
 <p style="color:#999;font-size:12px;margin:0 0 16px;">来源: 60s API · 实时热搜</p>
 <hr style="border:1px solid #eee;">
 <table style="width:100%;border-collapse:collapse;">"""]
+    if not items:
+        parts.append('<p style="color:#999;font-size:13px;margin:8px 0;">⌛ 该板块暂不可用</p>')
+        parts.append("</table>")
+        return "\n".join(parts)
     for i, item in enumerate(items):
         num = NUMS[i] if i < 10 else str(i + 1)
         hot_html = f' <span style="color:{color};font-size:12px;">🔥{item.get("hot_desc") or item.get("hot", "")}</span>' if show_hot and (item.get("hot_desc") or item.get("hot")) else ""
