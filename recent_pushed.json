@@ -34,5 +34,17 @@
   "ChromeDevTools/chrome-devtools-mcp",
   "vercel-labs/portless",
   "google-research/timesfm"
+ ],
+ "2026-09-04": [
+  "obra/superpowers",
+  "magnitudedev/magnitude",
+  "anthropics/skills",
+  "addyosmani/agent-skills",
+  "google-research/timesfm",
+  "fmtlib/fmt",
+  "bannedbook/fanqiang",
+  "f/prompts.chat",
+  "ByteByteGoHq/system-design-101",
+  "DietrichGebert/ponytail"
  ]
 }
