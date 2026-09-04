@@ -46,5 +46,17 @@
   "f/prompts.chat",
   "ByteByteGoHq/system-design-101",
   "DietrichGebert/ponytail"
+ ],
+ "2026-09-05": [
+  "cathrynlavery/diagram-design",
+  "anomalyco/opencode",
+  "bikini/exploitarium",
+  "radixark/miles",
+  "clshortfuse/renodx",
+  "bannedbook/fanqiang",
+  "fmtlib/fmt",
+  "google-research/timesfm",
+  "mattpocock/skills",
+  "DietrichGebert/ponytail"
  ]
 }
