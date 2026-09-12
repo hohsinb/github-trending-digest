@@ -142,5 +142,17 @@
   "vastsa/PI-Desktop",
   "armory3d/armorpaint",
   "Sonarr/Sonarr"
+ ],
+ "2026-09-13": [
+  "asgeirtj/system_prompts_leaks",
+  "max-sixty/worktrunk",
+  "SnailSploit/Claude-Red",
+  "multimodal-art-projection/YuE",
+  "vxcontrol/pentagi",
+  "Flowseal/zapret-discord-youtube",
+  "Shubhamsaboo/awesome-llm-apps",
+  "armory3d/armorpaint",
+  "Sonarr/Sonarr",
+  "yuliskov/SmartTube"
  ]
 }
