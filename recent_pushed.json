@@ -154,5 +154,17 @@
   "armory3d/armorpaint",
   "Sonarr/Sonarr",
   "yuliskov/SmartTube"
+ ],
+ "2026-09-14": [
+  "alibaba/open-code-review",
+  "calesthio/OpenMontage",
+  "tonhowtf/omniget",
+  "tech-leads-club/agent-skills",
+  "jiji262/douyin-downloader",
+  "yuliskov/SmartTube",
+  "huggingface/transformers",
+  "ever-co/ever-gauzy",
+  "Swordfish90/cool-retro-term",
+  "bilawalsidhu/gods-eye-view"
  ]
 }
