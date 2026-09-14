@@ -1,16 +1,4 @@
 {
- "2026-09-01": [
-  "tt-a1i/archify",
-  "THU-MAIC/OpenMAIC",
-  "K-Dense-AI/scientific-agent-skills",
-  "zhaoxuya520/reverse-skill",
-  "handsomestWei/patent-disclosure-skill",
-  "every-app/open-seo",
-  "affaan-m/ECC",
-  "p-e-w/heretic",
-  "k1tbyte/Wand-Enhancer",
-  "pollen-robotics/microduck_rl"
- ],
  "2026-09-02": [
   "browser-use/video-use",
   "VoltAgent/awesome-design-md",
@@ -166,5 +154,17 @@
   "ever-co/ever-gauzy",
   "Swordfish90/cool-retro-term",
   "bilawalsidhu/gods-eye-view"
+ ],
+ "2026-09-15": [
+  "Panniantong/Agent-Reach",
+  "666ghj/MiroFish",
+  "peetzweg/opendisplay",
+  "ruvnet/RuView",
+  "rlaope/oh-my-hermes",
+  "OpenBMB/VoxCPM",
+  "reconurge/flowsint",
+  "Crosstalk-Solutions/project-nomad",
+  "ever-co/ever-gauzy",
+  "huggingface/transformers"
  ]
 }
