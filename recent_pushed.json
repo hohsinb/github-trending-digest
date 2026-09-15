@@ -1,16 +1,4 @@
 {
- "2026-09-02": [
-  "browser-use/video-use",
-  "VoltAgent/awesome-design-md",
-  "firecrawl/pdf-inspector",
-  "Gitlawb/openclaude",
-  "averygan/reclip",
-  "Imbad0202/academic-research-skills",
-  "jingyaogong/minimind",
-  "iv-org/invidious",
-  "unclecode/crawl4ai",
-  "3b1b/manim"
- ],
  "2026-09-03": [
   "DietrichGebert/ponytail",
   "mattpocock/skills",
@@ -166,5 +154,17 @@
   "Crosstalk-Solutions/project-nomad",
   "ever-co/ever-gauzy",
   "huggingface/transformers"
+ ],
+ "2026-09-16": [
+  "earendil-works/pi",
+  "MG1937/ASC",
+  "Homebrew/BrewUI",
+  "NationalSecurityAgency/ghidra",
+  "ever-co/ever-gauzy",
+  "danny-avila/LibreChat",
+  "alibaba/open-code-review",
+  "debpalash/VoiceStudio",
+  "JustVugg/colibri",
+  "alphaXiv/OpenResearch"
  ]
 }
