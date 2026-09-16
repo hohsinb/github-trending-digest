@@ -1,16 +1,4 @@
 {
- "2026-09-03": [
-  "DietrichGebert/ponytail",
-  "mattpocock/skills",
-  "pacifio/atlas",
-  "debpalash/VoiceStudio",
-  "NousResearch/hermes-agent",
-  "JuliusBrussee/caveman",
-  "blader/humanizer",
-  "ChromeDevTools/chrome-devtools-mcp",
-  "vercel-labs/portless",
-  "google-research/timesfm"
- ],
  "2026-09-04": [
   "obra/superpowers",
   "magnitudedev/magnitude",
@@ -166,5 +154,17 @@
   "debpalash/VoiceStudio",
   "JustVugg/colibri",
   "alphaXiv/OpenResearch"
+ ],
+ "2026-09-17": [
+  "cloudflare/security-audit-skill",
+  "abue-ammar/tinycast",
+  "Tencent/WeKnora",
+  "Lakr233/vphone-cli",
+  "jamiepine/voicebox",
+  "anthropics/knowledge-work-plugins",
+  "anthropics/claude-code",
+  "NationalSecurityAgency/ghidra",
+  "ever-co/ever-gauzy",
+  "supabase/supabase"
  ]
 }
