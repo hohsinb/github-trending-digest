@@ -1,16 +1,4 @@
 {
- "2026-09-04": [
-  "obra/superpowers",
-  "magnitudedev/magnitude",
-  "anthropics/skills",
-  "addyosmani/agent-skills",
-  "google-research/timesfm",
-  "fmtlib/fmt",
-  "bannedbook/fanqiang",
-  "f/prompts.chat",
-  "ByteByteGoHq/system-design-101",
-  "DietrichGebert/ponytail"
- ],
  "2026-09-05": [
   "cathrynlavery/diagram-design",
   "anomalyco/opencode",
@@ -166,5 +154,17 @@
   "NationalSecurityAgency/ghidra",
   "ever-co/ever-gauzy",
   "supabase/supabase"
+ ],
+ "2026-09-18": [
+  "Tencent/BrowserSkill",
+  "TencentCloud/Octop",
+  "NationalSecurityAgency/ghidra",
+  "ever-co/ever-gauzy",
+  "cline/cline",
+  "roboflow/supervision",
+  "n8n-io/n8n",
+  "coder/coder",
+  "cilium/cilium",
+  "alibaba/open-code-review"
  ]
 }
