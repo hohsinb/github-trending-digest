@@ -1,16 +1,4 @@
 {
- "2026-09-05": [
-  "cathrynlavery/diagram-design",
-  "anomalyco/opencode",
-  "bikini/exploitarium",
-  "radixark/miles",
-  "clshortfuse/renodx",
-  "bannedbook/fanqiang",
-  "fmtlib/fmt",
-  "google-research/timesfm",
-  "mattpocock/skills",
-  "DietrichGebert/ponytail"
- ],
  "2026-09-06": [
   "humanlayer/skills",
   "BraveOPotato/FckSignups",
@@ -166,5 +154,17 @@
   "coder/coder",
   "cilium/cilium",
   "alibaba/open-code-review"
+ ],
+ "2026-09-19": [
+  "asciimoo/hister",
+  "addyosmani/agent-skills",
+  "Fission-AI/OpenSpec",
+  "tradesdontlie/tradingview-mcp",
+  "ahmedkhaleel2004/gitdiagram",
+  "coder/coder",
+  "rustfs/rustfs",
+  "ankitects/anki",
+  "supermemoryai/supermemory",
+  "supabase/supabase"
  ]
 }
