@@ -1,16 +1,4 @@
 {
- "2026-09-06": [
-  "humanlayer/skills",
-  "BraveOPotato/FckSignups",
-  "ruvnet/ruflo",
-  "WorldFlowAI/everything-claude-code",
-  "fmtlib/fmt",
-  "nvm-sh/nvm",
-  "DietrichGebert/ponytail",
-  "mattpocock/skills",
-  "affaan-m/ECC",
-  "cathrynlavery/diagram-design"
- ],
  "2026-09-07": [
   "aipoch/open-science",
   "coreyhaines31/marketingskills",
@@ -166,5 +154,17 @@
   "ankitects/anki",
   "supermemoryai/supermemory",
   "supabase/supabase"
+ ],
+ "2026-09-20": [
+  "trycua/cua",
+  "Open-Dev-Society/OpenStock",
+  "yynxxxxx/Codex-X",
+  "cactus-compute/needle",
+  "coder/coder",
+  "higgsfield-ai/higgsfield",
+  "ruanyf/weekly",
+  "docling-project/docling",
+  "cloudflare/quiche",
+  "ZuodaoTech/everyone-can-use-english"
  ]
 }
