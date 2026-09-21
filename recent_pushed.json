@@ -1,16 +1,4 @@
 {
- "2026-09-08": [
-  "heygen-com/hyperframes",
-  "microsoft/markitdown",
-  "jo-inc/camofox-browser",
-  "bytedance/deer-flow",
-  "mksglu/context-mode",
-  "pascalorg/editor",
-  "MoonTechLab/LunaTV",
-  "lightpanda-io/browser",
-  "affaan-m/ECC",
-  "BraveOPotato/FckSignups"
- ],
  "2026-09-09": [
   "ayghri/i-have-adhd",
   "multica-ai/andrej-karpathy-skills",
@@ -166,5 +154,17 @@
   "cloudflare/security-audit-skill",
   "trycua/cua",
   "affaan-m/ECC"
+ ],
+ "2026-09-22": [
+  "akitaonrails/ai-memory",
+  "zhouxiaoka/autoclip",
+  "coder/coder",
+  "ruanyf/weekly",
+  "mvt-project/mvt",
+  "cloudflare/quiche",
+  "Open-Dev-Society/OpenStock",
+  "BuilderIO/agent-native",
+  "trycua/cua",
+  "anthropics/financial-services"
  ]
 }
