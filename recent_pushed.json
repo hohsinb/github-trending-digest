@@ -1,16 +1,4 @@
 {
- "2026-09-07": [
-  "aipoch/open-science",
-  "coreyhaines31/marketingskills",
-  "OpenWhispr/openwhispr",
-  "openai/skills",
-  "The-Swarm-Corporation/AutoHedge",
-  "Stremio/stremio-web",
-  "llvm/llvm-project",
-  "mattpocock/skills",
-  "DietrichGebert/ponytail",
-  "affaan-m/ECC"
- ],
  "2026-09-08": [
   "heygen-com/hyperframes",
   "microsoft/markitdown",
@@ -166,5 +154,17 @@
   "docling-project/docling",
   "cloudflare/quiche",
   "ZuodaoTech/everyone-can-use-english"
+ ],
+ "2026-09-21": [
+  "vercel-labs/json-render",
+  "anthropics/financial-services",
+  "BuilderIO/agent-native",
+  "mihail911/modern-software-dev-assignments",
+  "higgsfield-ai/higgsfield",
+  "coder/coder",
+  "paperless-ngx/paperless-ngx",
+  "cloudflare/security-audit-skill",
+  "trycua/cua",
+  "affaan-m/ECC"
  ]
 }
