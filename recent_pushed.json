@@ -1,16 +1,4 @@
 {
- "2026-09-09": [
-  "ayghri/i-have-adhd",
-  "multica-ai/andrej-karpathy-skills",
-  "openai/plugins",
-  "browser-use/browser-use",
-  "viarotel-org/escrcpy",
-  "heygen-com/hyperframes",
-  "microsoft/markitdown",
-  "affaan-m/ECC",
-  "cathrynlavery/diagram-design",
-  "jo-inc/camofox-browser"
- ],
  "2026-09-10": [
   "freestylefly/awesome-gpt-image-2",
   "Tencent/teamai-cli",
@@ -165,6 +153,16 @@
   "Open-Dev-Society/OpenStock",
   "BuilderIO/agent-native",
   "trycua/cua",
+  "anthropics/financial-services"
+ ],
+ "2026-09-23": [
+  "google/ax",
+  "agent-substrate/substrate",
+  "superdesigndev/treg",
+  "browser-use/video-use",
+  "davila7/claude-code-templates",
+  "mvt-project/mvt",
+  "dream-num/univer",
   "anthropics/financial-services"
  ]
 }
