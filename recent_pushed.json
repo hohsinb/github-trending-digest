@@ -1,16 +1,4 @@
 {
- "2026-09-10": [
-  "freestylefly/awesome-gpt-image-2",
-  "Tencent/teamai-cli",
-  "liquidslr/system-design-notes",
-  "rohitg00/ai-engineering-from-scratch",
-  "earthtojake/text-to-cad",
-  "TauricResearch/TradingAgents",
-  "vastsa/PI-Desktop",
-  "ayghri/i-have-adhd",
-  "cathrynlavery/diagram-design",
-  "affaan-m/ECC"
- ],
  "2026-09-11": [
   "bilawalsidhu/gods-eye-view",
   "diegosouzapw/OmniRoute",
@@ -164,5 +152,17 @@
   "mvt-project/mvt",
   "dream-num/univer",
   "anthropics/financial-services"
+ ],
+ "2026-09-24": [
+  "obra/superpowers",
+  "pbakaus/impeccable",
+  "DeusData/codebase-memory-mcp",
+  "TNT-Likely/PanWatch",
+  "strands-agents/harness-sdk",
+  "HKUDS/CLI-Anything",
+  "dream-num/univer",
+  "mvt-project/mvt",
+  "harry7557558/spirula-studio",
+  "google/ax"
  ]
 }
