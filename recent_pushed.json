@@ -1,16 +1,4 @@
 {
- "2026-09-11": [
-  "bilawalsidhu/gods-eye-view",
-  "diegosouzapw/OmniRoute",
-  "JustVugg/colibri",
-  "alsk1992/CloddsBot",
-  "nashsu/llm_wiki",
-  "AlexsJones/llmfit",
-  "vercel-labs/skills",
-  "vastsa/PI-Desktop",
-  "armory3d/armorpaint",
-  "ayghri/i-have-adhd"
- ],
  "2026-09-12": [
   "github/spec-kit",
   "p1neappleXpress/OpenFlux",
@@ -164,5 +152,17 @@
   "mvt-project/mvt",
   "harry7557558/spirula-studio",
   "google/ax"
+ ],
+ "2026-09-25": [
+  "vectorize-io/hindsight",
+  "rohitg00/ai-engineering-from-scratch",
+  "dream-num/univer",
+  "mvt-project/mvt",
+  "FxEmbed/FxEmbed",
+  "julyx10/lap",
+  "leejet/stable-diffusion.cpp",
+  "NVIDIA/Model-Optimizer",
+  "google/ax",
+  "superdesigndev/treg"
  ]
 }
