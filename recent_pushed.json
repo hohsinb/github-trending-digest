@@ -1,16 +1,4 @@
 {
- "2026-09-14": [
-  "alibaba/open-code-review",
-  "calesthio/OpenMontage",
-  "tonhowtf/omniget",
-  "tech-leads-club/agent-skills",
-  "jiji262/douyin-downloader",
-  "yuliskov/SmartTube",
-  "huggingface/transformers",
-  "ever-co/ever-gauzy",
-  "Swordfish90/cool-retro-term",
-  "bilawalsidhu/gods-eye-view"
- ],
  "2026-09-15": [
   "Panniantong/Agent-Reach",
   "666ghj/MiroFish",
@@ -164,5 +152,15 @@
   "microsoft/vscode",
   "tensorflow/tensorflow",
   "vercel/next.js"
+ ],
+ "2026-09-29": [
+  "mvschwarz/openrig",
+  "NawfalMotii79/PLFM_RADAR",
+  "dream-num/univer",
+  "cs341-illinois/coursebook",
+  "byoungd/up",
+  "debpalash/VoiceStudio",
+  "paperclipai/paperclip",
+  "vectorize-io/hindsight"
  ]
 }
