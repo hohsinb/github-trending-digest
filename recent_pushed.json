@@ -1,16 +1,4 @@
 {
- "2026-09-15": [
-  "Panniantong/Agent-Reach",
-  "666ghj/MiroFish",
-  "peetzweg/opendisplay",
-  "ruvnet/RuView",
-  "rlaope/oh-my-hermes",
-  "OpenBMB/VoxCPM",
-  "reconurge/flowsint",
-  "Crosstalk-Solutions/project-nomad",
-  "ever-co/ever-gauzy",
-  "huggingface/transformers"
- ],
  "2026-09-16": [
   "earendil-works/pi",
   "MG1937/ASC",
@@ -162,5 +150,17 @@
   "debpalash/VoiceStudio",
   "paperclipai/paperclip",
   "vectorize-io/hindsight"
+ ],
+ "2026-09-30": [
+  "NVIDIA/OpenShell",
+  "VectifyAI/PageIndex",
+  "t8y2/dbx",
+  "oblien/openship",
+  "averygan/reclip",
+  "willfaust/Madeira",
+  "dream-num/univer",
+  "cs341-illinois/coursebook",
+  "rakyll/hey",
+  "debpalash/VoiceStudio"
  ]
 }
