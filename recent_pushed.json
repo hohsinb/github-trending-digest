@@ -1,16 +1,4 @@
 {
- "2026-09-16": [
-  "earendil-works/pi",
-  "MG1937/ASC",
-  "Homebrew/BrewUI",
-  "NationalSecurityAgency/ghidra",
-  "ever-co/ever-gauzy",
-  "danny-avila/LibreChat",
-  "alibaba/open-code-review",
-  "debpalash/VoiceStudio",
-  "JustVugg/colibri",
-  "alphaXiv/OpenResearch"
- ],
  "2026-09-17": [
   "cloudflare/security-audit-skill",
   "abue-ammar/tinycast",
@@ -162,5 +150,17 @@
   "cs341-illinois/coursebook",
   "rakyll/hey",
   "debpalash/VoiceStudio"
+ ],
+ "2026-10-01": [
+  "DietrichGebert/ponytail",
+  "heygen-com/hyperframes",
+  "colbymchenry/codegraph",
+  "openclaw/openclaw",
+  "ComposioHQ/awesome-claude-skills",
+  "mksglu/context-mode",
+  "modelcontextprotocol/servers",
+  "byoungd/up",
+  "harry0703/MoneyPrinterTurbo",
+  "firebase/firebase-ios-sdk"
  ]
 }
