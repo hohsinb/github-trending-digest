@@ -1,16 +1,4 @@
 {
- "2026-09-18": [
-  "Tencent/BrowserSkill",
-  "TencentCloud/Octop",
-  "NationalSecurityAgency/ghidra",
-  "ever-co/ever-gauzy",
-  "cline/cline",
-  "roboflow/supervision",
-  "n8n-io/n8n",
-  "coder/coder",
-  "cilium/cilium",
-  "alibaba/open-code-review"
- ],
  "2026-09-19": [
   "asciimoo/hister",
   "addyosmani/agent-skills",
@@ -162,5 +150,17 @@
   "NVIDIA/OpenShell",
   "DietrichGebert/ponytail",
   "mattpocock/skills"
+ ],
+ "2026-10-03": [
+  "Panniantong/Agent-Reach",
+  "JuliusBrussee/caveman",
+  "coreyhaines31/marketingskills",
+  "google/skills",
+  "Effect-TS/effect",
+  "getsentry/sentry",
+  "DietrichGebert/ponytail",
+  "mattpocock/skills",
+  "pbakaus/impeccable",
+  "mvschwarz/openrig"
  ]
 }
