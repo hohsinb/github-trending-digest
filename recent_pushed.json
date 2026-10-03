@@ -1,16 +1,4 @@
 {
- "2026-09-19": [
-  "asciimoo/hister",
-  "addyosmani/agent-skills",
-  "Fission-AI/OpenSpec",
-  "tradesdontlie/tradingview-mcp",
-  "ahmedkhaleel2004/gitdiagram",
-  "coder/coder",
-  "rustfs/rustfs",
-  "ankitects/anki",
-  "supermemoryai/supermemory",
-  "supabase/supabase"
- ],
  "2026-09-20": [
   "trycua/cua",
   "Open-Dev-Society/OpenStock",
@@ -162,5 +150,17 @@
   "mattpocock/skills",
   "pbakaus/impeccable",
   "mvschwarz/openrig"
+ ],
+ "2026-10-04": [
+  "cloudflare/cloudflare-os",
+  "pingdotgg/t3code",
+  "OpenCut-app/OpenCut",
+  "thedotmack/claude-mem",
+  "anthropics/claude-code",
+  "jamwithai/production-agentic-rag-course",
+  "meituan-longcat/LongCat-Video",
+  "Effect-TS/effect",
+  "getsentry/sentry",
+  "Panniantong/Agent-Reach"
  ]
 }
