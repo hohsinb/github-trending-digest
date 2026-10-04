@@ -1,16 +1,4 @@
 {
- "2026-09-20": [
-  "trycua/cua",
-  "Open-Dev-Society/OpenStock",
-  "yynxxxxx/Codex-X",
-  "cactus-compute/needle",
-  "coder/coder",
-  "higgsfield-ai/higgsfield",
-  "ruanyf/weekly",
-  "docling-project/docling",
-  "cloudflare/quiche",
-  "ZuodaoTech/everyone-can-use-english"
- ],
  "2026-09-21": [
   "vercel-labs/json-render",
   "anthropics/financial-services",
@@ -162,5 +150,17 @@
   "Effect-TS/effect",
   "getsentry/sentry",
   "Panniantong/Agent-Reach"
+ ],
+ "2026-10-05": [
+  "tester-army/e2e",
+  "michael-denyer/pstack-claude",
+  "antirez/ds4",
+  "calesthio/OpenMontage",
+  "addyosmani/agent-skills",
+  "earthtojake/text-to-cad",
+  "garrytan/gstack",
+  "caddyserver/caddy",
+  "getsentry/sentry",
+  "DietrichGebert/ponytail"
  ]
 }
