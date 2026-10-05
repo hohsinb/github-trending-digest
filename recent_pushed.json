@@ -1,16 +1,4 @@
 {
- "2026-09-21": [
-  "vercel-labs/json-render",
-  "anthropics/financial-services",
-  "BuilderIO/agent-native",
-  "mihail911/modern-software-dev-assignments",
-  "higgsfield-ai/higgsfield",
-  "coder/coder",
-  "paperless-ngx/paperless-ngx",
-  "cloudflare/security-audit-skill",
-  "trycua/cua",
-  "affaan-m/ECC"
- ],
  "2026-09-22": [
   "akitaonrails/ai-memory",
   "zhouxiaoka/autoclip",
@@ -162,5 +150,17 @@
   "caddyserver/caddy",
   "getsentry/sentry",
   "DietrichGebert/ponytail"
+ ],
+ "2026-10-06": [
+  "DuarteSantos8/openGym",
+  "boykopovar/AnyPS5",
+  "msitarzewski/agency-agents",
+  "M-Abozaid/esp32-c3-adblock",
+  "caddyserver/caddy",
+  "Stremio/stremio-web",
+  "tester-army/e2e",
+  "Panniantong/Agent-Reach",
+  "calesthio/OpenMontage",
+  "earthtojake/text-to-cad"
  ]
 }
