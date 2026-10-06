@@ -1,16 +1,4 @@
 {
- "2026-09-22": [
-  "akitaonrails/ai-memory",
-  "zhouxiaoka/autoclip",
-  "coder/coder",
-  "ruanyf/weekly",
-  "mvt-project/mvt",
-  "cloudflare/quiche",
-  "Open-Dev-Society/OpenStock",
-  "BuilderIO/agent-native",
-  "trycua/cua",
-  "anthropics/financial-services"
- ],
  "2026-09-23": [
   "google/ax",
   "agent-substrate/substrate",
@@ -162,5 +150,17 @@
   "Panniantong/Agent-Reach",
   "calesthio/OpenMontage",
   "earthtojake/text-to-cad"
+ ],
+ "2026-10-07": [
+  "morluto/rea",
+  "ayghri/i-have-adhd",
+  "cathrynlavery/diagram-design",
+  "deepseek-ai/DeepGEMM",
+  "tester-army/e2e",
+  "DuarteSantos8/openGym",
+  "boykopovar/AnyPS5",
+  "mattpocock/skills",
+  "earthtojake/text-to-cad",
+  "msitarzewski/agency-agents"
  ]
 }
