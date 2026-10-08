@@ -1,16 +1,4 @@
 {
- "2026-09-24": [
-  "obra/superpowers",
-  "pbakaus/impeccable",
-  "DeusData/codebase-memory-mcp",
-  "TNT-Likely/PanWatch",
-  "strands-agents/harness-sdk",
-  "HKUDS/CLI-Anything",
-  "dream-num/univer",
-  "mvt-project/mvt",
-  "harry7557558/spirula-studio",
-  "google/ax"
- ],
  "2026-09-25": [
   "vectorize-io/hindsight",
   "rohitg00/ai-engineering-from-scratch",
@@ -164,5 +152,16 @@
   "tester-army/e2e",
   "mattpocock/skills",
   "cathrynlavery/diagram-design"
+ ],
+ "2026-10-09": [
+  "anthropics/knowledge-work-plugins",
+  "liquidslr/system-design-notes",
+  "storytold/artcraft",
+  "EpicGames/raddebugger",
+  "boykopovar/AnyPS5",
+  "morluto/rea",
+  "mattpocock/skills",
+  "cathrynlavery/diagram-design",
+  "thedotmack/claude-mem"
  ]
 }
