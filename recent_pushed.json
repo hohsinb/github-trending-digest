@@ -1,16 +1,4 @@
 {
- "2026-09-26": [
-  "paperclipai/paperclip",
-  "mattpocock/skills",
-  "derv82/wifit3",
-  "androoAGI/starnet",
-  "shy3130/tick-stock-panel",
-  "anthropics/skills",
-  "anthropics/claude-plugins-official",
-  "dream-num/univer",
-  "NVIDIA/Model-Optimizer",
-  "openbao/openbao"
- ],
  "2026-09-27": [
   "zhaoxuya520/reverse-skill",
   "block/buzz",
@@ -163,5 +151,17 @@
   "cathrynlavery/diagram-design",
   "mattpocock/skills",
   "anthropics/knowledge-work-plugins"
+ ],
+ "2026-10-11": [
+  "hugohe3/ppt-master",
+  "multica-ai/andrej-karpathy-skills",
+  "storytold/artcraft",
+  "flutter/flutter",
+  "huggingface/transformers",
+  "pytorch/pytorch",
+  "tensorflow/tensorflow",
+  "morluto/rea",
+  "boykopovar/AnyPS5",
+  "mattpocock/skills"
  ]
 }
