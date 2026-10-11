@@ -1,16 +1,4 @@
 {
- "2026-09-27": [
-  "zhaoxuya520/reverse-skill",
-  "block/buzz",
-  "mobile-next/mobile-mcp",
-  "anthropics/claude-code-action",
-  "dream-num/univer",
-  "openbao/openbao",
-  "NVIDIA/Model-Optimizer",
-  "microsoft/vscode",
-  "tensorflow/tensorflow",
-  "vercel/next.js"
- ],
  "2026-09-29": [
   "mvschwarz/openrig",
   "NawfalMotii79/PLFM_RADAR",
@@ -163,5 +151,15 @@
   "morluto/rea",
   "boykopovar/AnyPS5",
   "mattpocock/skills"
+ ],
+ "2026-10-12": [
+  "bilawalsidhu/gods-eye-view",
+  "storytold/artcraft",
+  "lyogavin/airllm",
+  "chrislgarry/Apollo-11",
+  "pytorch/pytorch",
+  "morluto/rea",
+  "boykopovar/AnyPS5",
+  "cathrynlavery/diagram-design"
  ]
 }
