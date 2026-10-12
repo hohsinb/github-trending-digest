@@ -1,14 +1,4 @@
 {
- "2026-09-29": [
-  "mvschwarz/openrig",
-  "NawfalMotii79/PLFM_RADAR",
-  "dream-num/univer",
-  "cs341-illinois/coursebook",
-  "byoungd/up",
-  "debpalash/VoiceStudio",
-  "paperclipai/paperclip",
-  "vectorize-io/hindsight"
- ],
  "2026-09-30": [
   "NVIDIA/OpenShell",
   "VectifyAI/PageIndex",
@@ -161,5 +151,16 @@
   "morluto/rea",
   "boykopovar/AnyPS5",
   "cathrynlavery/diagram-design"
+ ],
+ "2026-10-13": [
+  "Alishahryar1/free-claude-code",
+  "storytold/artcraft",
+  "lyogavin/airllm",
+  "open-webui/open-webui",
+  "microsoft/BitNet",
+  "morluto/rea",
+  "cathrynlavery/diagram-design",
+  "bilawalsidhu/gods-eye-view",
+  "mksglu/context-mode"
  ]
 }
