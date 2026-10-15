@@ -1,16 +1,4 @@
 {
- "2026-10-02": [
-  "Friedrich-M/UniMate",
-  "pablostanley/yoinks",
-  "earendil-works/pi",
-  "cursor/plugins",
-  "tile-ai/tilelang",
-  "firebase/firebase-ios-sdk",
-  "HunxByts/GhostTrack",
-  "NVIDIA/OpenShell",
-  "DietrichGebert/ponytail",
-  "mattpocock/skills"
- ],
  "2026-10-03": [
   "Panniantong/Agent-Reach",
   "JuliusBrussee/caveman",
@@ -161,5 +149,17 @@
   "nvm-sh/nvm",
   "morluto/rea",
   "debpalash/VoiceStudio"
+ ],
+ "2026-10-16": [
+  "affaan-m/ECC",
+  "xerj-org/xerj",
+  "obra/superpowers",
+  "anthropics/claude-plugins-official",
+  "lightseekorg/tokenspeed",
+  "ruvnet/ruflo",
+  "NationalSecurityAgency/ghidra",
+  "morluto/rea",
+  "debpalash/VoiceStudio",
+  "K-Dense-AI/scientific-agent-skills"
  ]
 }
