@@ -1,16 +1,4 @@
 {
- "2026-10-03": [
-  "Panniantong/Agent-Reach",
-  "JuliusBrussee/caveman",
-  "coreyhaines31/marketingskills",
-  "google/skills",
-  "Effect-TS/effect",
-  "getsentry/sentry",
-  "DietrichGebert/ponytail",
-  "mattpocock/skills",
-  "pbakaus/impeccable",
-  "mvschwarz/openrig"
- ],
  "2026-10-04": [
   "cloudflare/cloudflare-os",
   "pingdotgg/t3code",
@@ -161,5 +149,17 @@
   "morluto/rea",
   "debpalash/VoiceStudio",
   "K-Dense-AI/scientific-agent-skills"
+ ],
+ "2026-10-17": [
+  "MadsLorentzen/ai-job-search",
+  "cursor/plugins",
+  "android/skills",
+  "hmjz100/LinkSwift",
+  "debpalash/VoiceStudio",
+  "xerj-org/xerj",
+  "anthropics/claude-plugins-official",
+  "K-Dense-AI/scientific-agent-skills",
+  "affaan-m/ECC",
+  "obra/superpowers"
  ]
 }
