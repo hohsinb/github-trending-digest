@@ -1,16 +1,4 @@
 {
- "2026-10-04": [
-  "cloudflare/cloudflare-os",
-  "pingdotgg/t3code",
-  "OpenCut-app/OpenCut",
-  "thedotmack/claude-mem",
-  "anthropics/claude-code",
-  "jamwithai/production-agentic-rag-course",
-  "meituan-longcat/LongCat-Video",
-  "Effect-TS/effect",
-  "getsentry/sentry",
-  "Panniantong/Agent-Reach"
- ],
  "2026-10-05": [
   "tester-army/e2e",
   "michael-denyer/pstack-claude",
@@ -161,5 +149,17 @@
   "K-Dense-AI/scientific-agent-skills",
   "affaan-m/ECC",
   "obra/superpowers"
+ ],
+ "2026-10-18": [
+  "stablyai/orca",
+  "anomalyco/opencode",
+  "akitaonrails/ai-memory",
+  "debpalash/VoiceStudio",
+  "MadsLorentzen/ai-job-search",
+  "anthropics/claude-plugins-official",
+  "xerj-org/xerj",
+  "affaan-m/ECC",
+  "K-Dense-AI/scientific-agent-skills",
+  "HKUDS/CLI-Anything"
  ]
 }
