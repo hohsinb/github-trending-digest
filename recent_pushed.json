@@ -1,16 +1,4 @@
 {
- "2026-10-07": [
-  "morluto/rea",
-  "ayghri/i-have-adhd",
-  "cathrynlavery/diagram-design",
-  "deepseek-ai/DeepGEMM",
-  "tester-army/e2e",
-  "DuarteSantos8/openGym",
-  "boykopovar/AnyPS5",
-  "mattpocock/skills",
-  "earthtojake/text-to-cad",
-  "msitarzewski/agency-agents"
- ],
  "2026-10-08": [
   "cloudflare/security-audit-skill",
   "trycua/cua",
@@ -161,5 +149,17 @@
   "anomalyco/opencode",
   "akitaonrails/ai-memory",
   "ruvnet/ruflo"
+ ],
+ "2026-10-21": [
+  "DietrichGebert/ponytail",
+  "Graphify-Labs/graphify",
+  "Comfy-Org/ComfyUI",
+  "vllm-project/vllm",
+  "MadsLorentzen/ai-job-search",
+  "cloudflare/security-audit-skill",
+  "stablyai/orca",
+  "anomalyco/opencode",
+  "ruvnet/ruflo",
+  "msitarzewski/agency-agents"
  ]
 }
