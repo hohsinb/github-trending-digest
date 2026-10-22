@@ -1,15 +1,4 @@
 {
- "2026-10-09": [
-  "anthropics/knowledge-work-plugins",
-  "liquidslr/system-design-notes",
-  "storytold/artcraft",
-  "EpicGames/raddebugger",
-  "boykopovar/AnyPS5",
-  "morluto/rea",
-  "mattpocock/skills",
-  "cathrynlavery/diagram-design",
-  "thedotmack/claude-mem"
- ],
  "2026-10-10": [
   "alibaba/open-code-review",
   "Robbyant/lingbot-map",
@@ -161,5 +150,16 @@
   "Graphify-Labs/graphify",
   "akitaonrails/ai-memory",
   "headroomlabs-ai/headroom"
+ ],
+ "2026-10-23": [
+  "luongnv89/claude-howto",
+  "supabase/supabase",
+  "php/php-src",
+  "Meloong-Git/PCL",
+  "fastapi/fastapi",
+  "cloudflare/security-audit-skill",
+  "DietrichGebert/ponytail",
+  "Graphify-Labs/graphify",
+  "anthropics/knowledge-work-plugins"
  ]
 }
