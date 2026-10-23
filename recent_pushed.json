@@ -1,16 +1,4 @@
 {
- "2026-10-10": [
-  "alibaba/open-code-review",
-  "Robbyant/lingbot-map",
-  "twostraws/SwiftUI-Agent-Skill",
-  "storytold/artcraft",
-  "BerriAI/litellm",
-  "morluto/rea",
-  "boykopovar/AnyPS5",
-  "cathrynlavery/diagram-design",
-  "mattpocock/skills",
-  "anthropics/knowledge-work-plugins"
- ],
  "2026-10-11": [
   "hugohe3/ppt-master",
   "multica-ai/andrej-karpathy-skills",
@@ -160,6 +148,16 @@
   "cloudflare/security-audit-skill",
   "DietrichGebert/ponytail",
   "Graphify-Labs/graphify",
+  "anthropics/knowledge-work-plugins"
+ ],
+ "2026-10-24": [
+  "NVIDIA/OpenShell",
+  "Renhuai123/ziwei-doushu",
+  "SnailSploit/Claude-Red",
+  "OpenBMB/VoxCPM",
+  "php/php-src",
+  "nodejs/node",
+  "cloudflare/security-audit-skill",
   "anthropics/knowledge-work-plugins"
  ]
 }
