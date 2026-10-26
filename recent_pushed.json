@@ -1,16 +1,4 @@
 {
- "2026-10-11": [
-  "hugohe3/ppt-master",
-  "multica-ai/andrej-karpathy-skills",
-  "storytold/artcraft",
-  "flutter/flutter",
-  "huggingface/transformers",
-  "pytorch/pytorch",
-  "tensorflow/tensorflow",
-  "morluto/rea",
-  "boykopovar/AnyPS5",
-  "mattpocock/skills"
- ],
  "2026-10-12": [
   "bilawalsidhu/gods-eye-view",
   "storytold/artcraft",
@@ -159,5 +147,17 @@
   "nodejs/node",
   "cloudflare/security-audit-skill",
   "anthropics/knowledge-work-plugins"
+ ],
+ "2026-10-27": [
+  "Nutlope/hallmark",
+  "pbakaus/impeccable",
+  "makecindy/cindy",
+  "JetBrains/thinkrail",
+  "TauricResearch/TradingAgents",
+  "pollen-robotics/microduck",
+  "Panniantong/Agent-Reach",
+  "nightly-labs/openbot",
+  "alchaincyf/huashu-design",
+  "NVIDIA/SkillSpector"
  ]
 }
