@@ -1,14 +1,4 @@
 {
- "2026-10-12": [
-  "bilawalsidhu/gods-eye-view",
-  "storytold/artcraft",
-  "lyogavin/airllm",
-  "chrislgarry/Apollo-11",
-  "pytorch/pytorch",
-  "morluto/rea",
-  "boykopovar/AnyPS5",
-  "cathrynlavery/diagram-design"
- ],
  "2026-10-13": [
   "Alishahryar1/free-claude-code",
   "storytold/artcraft",
@@ -159,5 +149,17 @@
   "nightly-labs/openbot",
   "alchaincyf/huashu-design",
   "NVIDIA/SkillSpector"
+ ],
+ "2026-10-28": [
+  "elayadesign/ai-design-skills",
+  "HKUDS/DeepTutor",
+  "togg53192-cmd/jailbreaks",
+  "gitroomhq/postiz-app",
+  "Nutlope/hallmark",
+  "makecindy/cindy",
+  "JetBrains/thinkrail",
+  "pbakaus/impeccable",
+  "affaan-m/ECC",
+  "nightly-labs/openbot"
  ]
 }
