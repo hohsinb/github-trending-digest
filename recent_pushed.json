@@ -1,15 +1,4 @@
 {
- "2026-10-13": [
-  "Alishahryar1/free-claude-code",
-  "storytold/artcraft",
-  "lyogavin/airllm",
-  "open-webui/open-webui",
-  "microsoft/BitNet",
-  "morluto/rea",
-  "cathrynlavery/diagram-design",
-  "bilawalsidhu/gods-eye-view",
-  "mksglu/context-mode"
- ],
  "2026-10-14": [
   "xtool-org/xtool",
   "vercel-labs/skills",
@@ -161,5 +150,17 @@
   "pbakaus/impeccable",
   "affaan-m/ECC",
   "nightly-labs/openbot"
+ ],
+ "2026-10-29": [
+  "ruvnet/RuView",
+  "expo/skills",
+  "macro-inc/macro",
+  "hmjz100/LinkSwift",
+  "xiaolai/the-craft-of-selfteaching",
+  "HKUDS/DeepTutor",
+  "elayadesign/ai-design-skills",
+  "Nutlope/hallmark",
+  "togg53192-cmd/jailbreaks",
+  "pbakaus/impeccable"
  ]
 }
