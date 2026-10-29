@@ -1,15 +1,4 @@
 {
- "2026-10-14": [
-  "xtool-org/xtool",
-  "vercel-labs/skills",
-  "storytold/artcraft",
-  "lyogavin/airllm",
-  "morluto/rea",
-  "debpalash/VoiceStudio",
-  "bilawalsidhu/gods-eye-view",
-  "cathrynlavery/diagram-design",
-  "mksglu/context-mode"
- ],
  "2026-10-15": [
   "ifixai-ai/iFixAi",
   "vxcontrol/pentagi",
@@ -162,5 +151,17 @@
   "Nutlope/hallmark",
   "togg53192-cmd/jailbreaks",
   "pbakaus/impeccable"
+ ],
+ "2026-10-30": [
+  "milind-soni/OpenMausBot",
+  "Donchitos/Claude-Code-Game-Studios",
+  "CopilotKit/OpenBot",
+  "thedotmack/claude-mem",
+  "pbakaus/impeccable",
+  "HKUDS/DeepTutor",
+  "togg53192-cmd/jailbreaks",
+  "elayadesign/ai-design-skills",
+  "JetBrains/thinkrail",
+  "obra/superpowers"
  ]
 }
