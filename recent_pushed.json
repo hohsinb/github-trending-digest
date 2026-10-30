@@ -1,16 +1,4 @@
 {
- "2026-10-15": [
-  "ifixai-ai/iFixAi",
-  "vxcontrol/pentagi",
-  "K-Dense-AI/scientific-agent-skills",
-  "HKUDS/CLI-Anything",
-  "NationalSecurityAgency/ghidra",
-  "rust-lang/rust",
-  "ntdevlabs/tiny11builder",
-  "nvm-sh/nvm",
-  "morluto/rea",
-  "debpalash/VoiceStudio"
- ],
  "2026-10-16": [
   "affaan-m/ECC",
   "xerj-org/xerj",
@@ -163,5 +151,17 @@
   "elayadesign/ai-design-skills",
   "JetBrains/thinkrail",
   "obra/superpowers"
+ ],
+ "2026-10-31": [
+  "pingdotgg/t3code",
+  "mattpocock/skills",
+  "anthropics/skills",
+  "lightpanda-io/browser",
+  "togg53192-cmd/jailbreaks",
+  "pbakaus/impeccable",
+  "HKUDS/DeepTutor",
+  "Renhuai123/ziwei-doushu",
+  "obra/superpowers",
+  "milind-soni/OpenMausBot"
  ]
 }
