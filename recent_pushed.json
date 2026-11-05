@@ -1,16 +1,4 @@
 {
- "2026-10-18": [
-  "stablyai/orca",
-  "anomalyco/opencode",
-  "akitaonrails/ai-memory",
-  "debpalash/VoiceStudio",
-  "MadsLorentzen/ai-job-search",
-  "anthropics/claude-plugins-official",
-  "xerj-org/xerj",
-  "affaan-m/ECC",
-  "K-Dense-AI/scientific-agent-skills",
-  "HKUDS/CLI-Anything"
- ],
  "2026-10-19": [
   "Kruk2/jasna",
   "Comfy-Org/ComfyUI",
@@ -163,5 +151,17 @@
   "D4Vinci/Scrapling",
   "hyprwm/Hyprland",
   "kornia/kornia"
+ ],
+ "2026-11-06": [
+  "NVIDIA/auto-ontology",
+  "JiaFeiMiao-K-Cat/DiscImageStudio",
+  "scenario-labs/skills",
+  "floci-io/floci",
+  "garrytan/gstack",
+  "ConardLi/garden-skills",
+  "google/skills",
+  "vercel-labs/agent-browser",
+  "Usagi-org/ai-goofish-monitor",
+  "microsoft/VibeVoice"
  ]
 }
