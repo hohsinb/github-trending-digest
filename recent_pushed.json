@@ -1,16 +1,4 @@
 {
- "2026-10-19": [
-  "Kruk2/jasna",
-  "Comfy-Org/ComfyUI",
-  "mlabonne/llm-course",
-  "MadsLorentzen/ai-job-search",
-  "debpalash/VoiceStudio",
-  "anomalyco/opencode",
-  "anthropics/claude-plugins-official",
-  "stablyai/orca",
-  "akitaonrails/ai-memory",
-  "ruvnet/ruflo"
- ],
  "2026-10-20": [
   "withmarbleapp/os-taxonomy",
   "headroomlabs-ai/headroom",
@@ -163,5 +151,17 @@
   "vercel-labs/agent-browser",
   "Usagi-org/ai-goofish-monitor",
   "microsoft/VibeVoice"
+ ],
+ "2026-11-07": [
+  "microsoft/vscode",
+  "zed-industries/zed",
+  "react/react",
+  "symfony/symfony",
+  "astral-sh/ruff",
+  "rust-lang/rust",
+  "nushell/nushell",
+  "rails/rails",
+  "prometheus/prometheus",
+  "angular/angular"
  ]
 }
