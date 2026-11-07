@@ -1,16 +1,4 @@
 {
- "2026-10-20": [
-  "withmarbleapp/os-taxonomy",
-  "headroomlabs-ai/headroom",
-  "shiyu-coder/Kronos",
-  "anthropics/claude-code",
-  "Comfy-Org/ComfyUI",
-  "MadsLorentzen/ai-job-search",
-  "stablyai/orca",
-  "anomalyco/opencode",
-  "akitaonrails/ai-memory",
-  "ruvnet/ruflo"
- ],
  "2026-10-21": [
   "DietrichGebert/ponytail",
   "Graphify-Labs/graphify",
@@ -163,5 +151,17 @@
   "rails/rails",
   "prometheus/prometheus",
   "angular/angular"
+ ],
+ "2026-11-08": [
+  "ranxianglei/billion-context",
+  "mbillow/localthings",
+  "dsx-ai-factory/nvke",
+  "meta/astryx",
+  "sherlock-project/sherlock",
+  "zed-industries/zed",
+  "astral-sh/ruff",
+  "prometheus/prometheus",
+  "tailwindlabs/tailwindcss",
+  "cloudflare/security-audit-skill"
  ]
 }
