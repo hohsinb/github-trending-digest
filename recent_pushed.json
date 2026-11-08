@@ -1,16 +1,4 @@
 {
- "2026-10-21": [
-  "DietrichGebert/ponytail",
-  "Graphify-Labs/graphify",
-  "Comfy-Org/ComfyUI",
-  "vllm-project/vllm",
-  "MadsLorentzen/ai-job-search",
-  "cloudflare/security-audit-skill",
-  "stablyai/orca",
-  "anomalyco/opencode",
-  "ruvnet/ruflo",
-  "msitarzewski/agency-agents"
- ],
  "2026-10-22": [
   "Comfy-Org/ComfyUI",
   "supabase/supabase",
@@ -163,5 +151,16 @@
   "prometheus/prometheus",
   "tailwindlabs/tailwindcss",
   "cloudflare/security-audit-skill"
+ ],
+ "2026-11-09": [
+  "sherlock-project/sherlock",
+  "anthropics/claude-quickstarts",
+  "google-deepmind/mujoco",
+  "milind-soni/OpenMausBot",
+  "meta/astryx",
+  "vercel-labs/agent-browser",
+  "anthropics/skills",
+  "ranxianglei/billion-context",
+  "dsx-ai-factory/nvke"
  ]
 }
