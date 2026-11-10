@@ -1,16 +1,4 @@
 {
- "2026-10-22": [
-  "Comfy-Org/ComfyUI",
-  "supabase/supabase",
-  "vllm-project/vllm",
-  "twentyhq/twenty",
-  "DietrichGebert/ponytail",
-  "cloudflare/security-audit-skill",
-  "stablyai/orca",
-  "Graphify-Labs/graphify",
-  "akitaonrails/ai-memory",
-  "headroomlabs-ai/headroom"
- ],
  "2026-10-23": [
   "luongnv89/claude-howto",
   "supabase/supabase",
@@ -162,5 +150,17 @@
   "anthropics/skills",
   "ranxianglei/billion-context",
   "dsx-ai-factory/nvke"
+ ],
+ "2026-11-11": [
+  "homeassistant-ai/ha-mcp",
+  "addyosmani/agent-skills",
+  "tokio-rs/topcoat",
+  "we-promise/sure",
+  "sherlock-project/sherlock",
+  "anthropics/claude-quickstarts",
+  "google-deepmind/mujoco",
+  "meta/astryx",
+  "anthropics/skills",
+  "mattpocock/skills"
  ]
 }
