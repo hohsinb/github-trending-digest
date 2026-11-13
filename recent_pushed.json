@@ -1,15 +1,4 @@
 {
- "2026-10-23": [
-  "luongnv89/claude-howto",
-  "supabase/supabase",
-  "php/php-src",
-  "Meloong-Git/PCL",
-  "fastapi/fastapi",
-  "cloudflare/security-audit-skill",
-  "DietrichGebert/ponytail",
-  "Graphify-Labs/graphify",
-  "anthropics/knowledge-work-plugins"
- ],
  "2026-10-24": [
   "NVIDIA/OpenShell",
   "Renhuai123/ziwei-doushu",
@@ -162,5 +151,17 @@
   "meta/astryx",
   "anthropics/skills",
   "mattpocock/skills"
+ ],
+ "2026-11-14": [
+  "GoogleChrome/modern-web-guidance-src",
+  "openai/codex-security",
+  "Likely7/Veyra-NRVideo",
+  "alibaba/open-code-review",
+  "ZhuLinsen/daily_stock_analysis",
+  "ChromeDevTools/chrome-devtools-mcp",
+  "backnotprop/plannotator",
+  "block/buzz",
+  "tradermonty/claude-trading-skills",
+  "tailscale/tailcat"
  ]
 }
