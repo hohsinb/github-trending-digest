@@ -1,14 +1,4 @@
 {
- "2026-10-24": [
-  "NVIDIA/OpenShell",
-  "Renhuai123/ziwei-doushu",
-  "SnailSploit/Claude-Red",
-  "OpenBMB/VoxCPM",
-  "php/php-src",
-  "nodejs/node",
-  "cloudflare/security-audit-skill",
-  "anthropics/knowledge-work-plugins"
- ],
  "2026-10-27": [
   "Nutlope/hallmark",
   "pbakaus/impeccable",
@@ -163,5 +153,17 @@
   "block/buzz",
   "tradermonty/claude-trading-skills",
   "tailscale/tailcat"
+ ],
+ "2026-11-15": [
+  "Tencent/LoopForge",
+  "ashhart/TensorFold",
+  "JuliusBrussee/caveman",
+  "QwenLM/qwen-code",
+  "ag-ui-protocol/ag-ui",
+  "dream-num/univer",
+  "louislam/uptime-kuma",
+  "martin-olivier/airgorah",
+  "GoogleChrome/modern-web-guidance-src",
+  "alibaba/open-code-review"
  ]
 }
