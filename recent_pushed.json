@@ -1,16 +1,4 @@
 {
- "2026-10-27": [
-  "Nutlope/hallmark",
-  "pbakaus/impeccable",
-  "makecindy/cindy",
-  "JetBrains/thinkrail",
-  "TauricResearch/TradingAgents",
-  "pollen-robotics/microduck",
-  "Panniantong/Agent-Reach",
-  "nightly-labs/openbot",
-  "alchaincyf/huashu-design",
-  "NVIDIA/SkillSpector"
- ],
  "2026-10-28": [
   "elayadesign/ai-design-skills",
   "HKUDS/DeepTutor",
@@ -165,5 +153,17 @@
   "martin-olivier/airgorah",
   "GoogleChrome/modern-web-guidance-src",
   "alibaba/open-code-review"
+ ],
+ "2026-11-16": [
+  "NVIDIA/SkillEvaluator",
+  "elementalsouls/Claude-BugHunter",
+  "google-labs-code/stitch-skills",
+  "dream-num/univer",
+  "ggml-org/ggml",
+  "GoogleChrome/modern-web-guidance-src",
+  "alibaba/open-code-review",
+  "backnotprop/plannotator",
+  "Tencent/LoopForge",
+  "ChromeDevTools/chrome-devtools-mcp"
  ]
 }
