@@ -1,16 +1,4 @@
 {
- "2026-10-28": [
-  "elayadesign/ai-design-skills",
-  "HKUDS/DeepTutor",
-  "togg53192-cmd/jailbreaks",
-  "gitroomhq/postiz-app",
-  "Nutlope/hallmark",
-  "makecindy/cindy",
-  "JetBrains/thinkrail",
-  "pbakaus/impeccable",
-  "affaan-m/ECC",
-  "nightly-labs/openbot"
- ],
  "2026-10-29": [
   "ruvnet/RuView",
   "expo/skills",
@@ -165,5 +153,17 @@
   "backnotprop/plannotator",
   "Tencent/LoopForge",
   "ChromeDevTools/chrome-devtools-mcp"
+ ],
+ "2026-11-17": [
+  "kajisho5/ffmpeg-skill",
+  "DeanChensj/jiangshan-map",
+  "google-research/paper-orchestra",
+  "mvanhorn/last30days-skill",
+  "getarcaneapp/arcane",
+  "dream-num/univer",
+  "sveltejs/svelte",
+  "NVIDIA/SkillEvaluator",
+  "alibaba/open-code-review",
+  "tradermonty/claude-trading-skills"
  ]
 }
