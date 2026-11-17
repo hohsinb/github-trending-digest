@@ -1,16 +1,4 @@
 {
- "2026-10-29": [
-  "ruvnet/RuView",
-  "expo/skills",
-  "macro-inc/macro",
-  "hmjz100/LinkSwift",
-  "xiaolai/the-craft-of-selfteaching",
-  "HKUDS/DeepTutor",
-  "elayadesign/ai-design-skills",
-  "Nutlope/hallmark",
-  "togg53192-cmd/jailbreaks",
-  "pbakaus/impeccable"
- ],
  "2026-10-30": [
   "milind-soni/OpenMausBot",
   "Donchitos/Claude-Code-Game-Studios",
@@ -165,5 +153,17 @@
   "NVIDIA/SkillEvaluator",
   "alibaba/open-code-review",
   "tradermonty/claude-trading-skills"
+ ],
+ "2026-11-18": [
+  "affaan-m/ECC",
+  "cursor/plugins",
+  "dream-num/univer",
+  "sveltejs/svelte",
+  "jingyaogong/minimind",
+  "ag-ui-protocol/ag-ui",
+  "google-research/paper-orchestra",
+  "elementalsouls/Claude-BugHunter",
+  "Tencent/LoopForge",
+  "mvanhorn/last30days-skill"
  ]
 }
