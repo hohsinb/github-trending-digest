@@ -1,16 +1,4 @@
 {
- "2026-10-30": [
-  "milind-soni/OpenMausBot",
-  "Donchitos/Claude-Code-Game-Studios",
-  "CopilotKit/OpenBot",
-  "thedotmack/claude-mem",
-  "pbakaus/impeccable",
-  "HKUDS/DeepTutor",
-  "togg53192-cmd/jailbreaks",
-  "elayadesign/ai-design-skills",
-  "JetBrains/thinkrail",
-  "obra/superpowers"
- ],
  "2026-10-31": [
   "pingdotgg/t3code",
   "mattpocock/skills",
@@ -165,5 +153,17 @@
   "elementalsouls/Claude-BugHunter",
   "Tencent/LoopForge",
   "mvanhorn/last30days-skill"
+ ],
+ "2026-11-19": [
+  "HKUDS/CLI-Anything",
+  "punkpeye/awesome-mcp-servers",
+  "sveltejs/svelte",
+  "n8n-io/n8n",
+  "jquery/jquery",
+  "astral-sh/uv",
+  "appwrite/appwrite",
+  "nvm-sh/nvm",
+  "solidjs/solid",
+  "openvinotoolkit/openvino"
  ]
 }
