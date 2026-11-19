@@ -1,16 +1,4 @@
 {
- "2026-10-31": [
-  "pingdotgg/t3code",
-  "mattpocock/skills",
-  "anthropics/skills",
-  "lightpanda-io/browser",
-  "togg53192-cmd/jailbreaks",
-  "pbakaus/impeccable",
-  "HKUDS/DeepTutor",
-  "Renhuai123/ziwei-doushu",
-  "obra/superpowers",
-  "milind-soni/OpenMausBot"
- ],
  "2026-11-01": [
   "Orkas-AI/Orkas",
   "vorssaint/vorssaint-utils",
@@ -165,5 +153,17 @@
   "nvm-sh/nvm",
   "solidjs/solid",
   "openvinotoolkit/openvino"
+ ],
+ "2026-11-20": [
+  "mjmirza/app-store-compliance",
+  "cathrynlavery/diagram-design",
+  "zhouxiaoka/autoclip",
+  "Tracer-Cloud/opensre",
+  "firecrawl/firecrawl",
+  "XiaoYouChR/Ghost-Downloader-3",
+  "jingyaogong/minimind",
+  "openvinotoolkit/openvino",
+  "toeverything/AFFiNE",
+  "nginx/nginx"
  ]
 }
