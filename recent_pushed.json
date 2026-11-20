@@ -1,16 +1,4 @@
 {
- "2026-11-01": [
-  "Orkas-AI/Orkas",
-  "vorssaint/vorssaint-utils",
-  "THU-MAIC/OpenMAIC",
-  "lightpanda-io/browser",
-  "bregman-arie/devops-exercises",
-  "thedotmack/claude-mem",
-  "milind-soni/OpenMausBot",
-  "pbakaus/impeccable",
-  "pingdotgg/t3code",
-  "Renhuai123/ziwei-doushu"
- ],
  "2026-11-03": [
   "vercel-labs/agent-desktop",
   "JustVugg/colibri",
@@ -165,5 +153,17 @@
   "openvinotoolkit/openvino",
   "toeverything/AFFiNE",
   "nginx/nginx"
+ ],
+ "2026-11-21": [
+  "obra/superpowers",
+  "firecrawl/firecrawl",
+  "XiaoYouChR/Ghost-Downloader-3",
+  "jingyaogong/minimind",
+  "toeverything/AFFiNE",
+  "nginx/nginx",
+  "openvinotoolkit/openvino",
+  "elementalsouls/Claude-BugHunter",
+  "mjmirza/app-store-compliance",
+  "zhouxiaoka/autoclip"
  ]
 }
