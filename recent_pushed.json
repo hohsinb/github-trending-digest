@@ -1,16 +1,4 @@
 {
- "2026-11-07": [
-  "microsoft/vscode",
-  "zed-industries/zed",
-  "react/react",
-  "symfony/symfony",
-  "astral-sh/ruff",
-  "rust-lang/rust",
-  "nushell/nushell",
-  "rails/rails",
-  "prometheus/prometheus",
-  "angular/angular"
- ],
  "2026-11-08": [
   "ranxianglei/billion-context",
   "mbillow/localthings",
@@ -165,5 +153,17 @@
   "mjmirza/app-store-compliance",
   "obra/superpowers",
   "HKUDS/CLI-Anything"
+ ],
+ "2026-11-25": [
+  "XiaoYouChR/Ghost-Downloader-3",
+  "firecrawl/firecrawl",
+  "jingyaogong/minimind",
+  "toeverything/AFFiNE",
+  "openvinotoolkit/openvino",
+  "nginx/nginx",
+  "elementalsouls/Claude-BugHunter",
+  "mjmirza/app-store-compliance",
+  "HKUDS/CLI-Anything",
+  "obra/superpowers"
  ]
 }
