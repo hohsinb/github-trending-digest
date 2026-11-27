@@ -1,15 +1,4 @@
 {
- "2026-11-09": [
-  "sherlock-project/sherlock",
-  "anthropics/claude-quickstarts",
-  "google-deepmind/mujoco",
-  "milind-soni/OpenMausBot",
-  "meta/astryx",
-  "vercel-labs/agent-browser",
-  "anthropics/skills",
-  "ranxianglei/billion-context",
-  "dsx-ai-factory/nvke"
- ],
  "2026-11-11": [
   "homeassistant-ai/ha-mcp",
   "addyosmani/agent-skills",
@@ -165,5 +154,17 @@
   "cathrynlavery/diagram-design",
   "obra/superpowers",
   "mjmirza/app-store-compliance"
+ ],
+ "2026-11-28": [
+  "XiaoYouChR/Ghost-Downloader-3",
+  "firecrawl/firecrawl",
+  "jingyaogong/minimind",
+  "toeverything/AFFiNE",
+  "openvinotoolkit/openvino",
+  "nginx/nginx",
+  "elementalsouls/Claude-BugHunter",
+  "obra/superpowers",
+  "mjmirza/app-store-compliance",
+  "zhouxiaoka/autoclip"
  ]
 }
