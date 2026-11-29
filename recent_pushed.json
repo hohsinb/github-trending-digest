@@ -1,16 +1,4 @@
 {
- "2026-11-14": [
-  "GoogleChrome/modern-web-guidance-src",
-  "openai/codex-security",
-  "Likely7/Veyra-NRVideo",
-  "alibaba/open-code-review",
-  "ZhuLinsen/daily_stock_analysis",
-  "ChromeDevTools/chrome-devtools-mcp",
-  "backnotprop/plannotator",
-  "block/buzz",
-  "tradermonty/claude-trading-skills",
-  "tailscale/tailcat"
- ],
  "2026-11-15": [
   "Tencent/LoopForge",
   "ashhart/TensorFold",
@@ -162,6 +150,18 @@
   "jingyaogong/minimind",
   "nginx/nginx",
   "openvinotoolkit/openvino",
+  "elementalsouls/Claude-BugHunter",
+  "mjmirza/app-store-compliance",
+  "obra/superpowers",
+  "HKUDS/CLI-Anything"
+ ],
+ "2026-11-30": [
+  "firecrawl/firecrawl",
+  "XiaoYouChR/Ghost-Downloader-3",
+  "toeverything/AFFiNE",
+  "jingyaogong/minimind",
+  "openvinotoolkit/openvino",
+  "nginx/nginx",
   "elementalsouls/Claude-BugHunter",
   "mjmirza/app-store-compliance",
   "obra/superpowers",
