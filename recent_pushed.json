@@ -1,16 +1,4 @@
 {
- "2026-11-15": [
-  "Tencent/LoopForge",
-  "ashhart/TensorFold",
-  "JuliusBrussee/caveman",
-  "QwenLM/qwen-code",
-  "ag-ui-protocol/ag-ui",
-  "dream-num/univer",
-  "louislam/uptime-kuma",
-  "martin-olivier/airgorah",
-  "GoogleChrome/modern-web-guidance-src",
-  "alibaba/open-code-review"
- ],
  "2026-11-16": [
   "NVIDIA/SkillEvaluator",
   "elementalsouls/Claude-BugHunter",
@@ -166,5 +154,17 @@
   "mjmirza/app-store-compliance",
   "obra/superpowers",
   "HKUDS/CLI-Anything"
+ ],
+ "2026-12-01": [
+  "XiaoYouChR/Ghost-Downloader-3",
+  "firecrawl/firecrawl",
+  "jingyaogong/minimind",
+  "toeverything/AFFiNE",
+  "nginx/nginx",
+  "openvinotoolkit/openvino",
+  "elementalsouls/Claude-BugHunter",
+  "obra/superpowers",
+  "mjmirza/app-store-compliance",
+  "mvanhorn/last30days-skill"
  ]
 }
