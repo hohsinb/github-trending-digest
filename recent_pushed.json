@@ -1,16 +1,4 @@
 {
- "2026-11-17": [
-  "kajisho5/ffmpeg-skill",
-  "DeanChensj/jiangshan-map",
-  "google-research/paper-orchestra",
-  "mvanhorn/last30days-skill",
-  "getarcaneapp/arcane",
-  "dream-num/univer",
-  "sveltejs/svelte",
-  "NVIDIA/SkillEvaluator",
-  "alibaba/open-code-review",
-  "tradermonty/claude-trading-skills"
- ],
  "2026-11-18": [
   "affaan-m/ECC",
   "cursor/plugins",
@@ -166,5 +154,17 @@
   "obra/superpowers",
   "cathrynlavery/diagram-design",
   "mjmirza/app-store-compliance"
+ ],
+ "2026-12-03": [
+  "google-labs-code/stitch-skills",
+  "firecrawl/firecrawl",
+  "XiaoYouChR/Ghost-Downloader-3",
+  "jingyaogong/minimind",
+  "toeverything/AFFiNE",
+  "openvinotoolkit/openvino",
+  "nginx/nginx",
+  "elementalsouls/Claude-BugHunter",
+  "obra/superpowers",
+  "cathrynlavery/diagram-design"
  ]
 }
