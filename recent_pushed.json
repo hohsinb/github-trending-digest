@@ -1,16 +1,4 @@
 {
- "2026-11-20": [
-  "mjmirza/app-store-compliance",
-  "cathrynlavery/diagram-design",
-  "zhouxiaoka/autoclip",
-  "Tracer-Cloud/opensre",
-  "firecrawl/firecrawl",
-  "XiaoYouChR/Ghost-Downloader-3",
-  "jingyaogong/minimind",
-  "openvinotoolkit/openvino",
-  "toeverything/AFFiNE",
-  "nginx/nginx"
- ],
  "2026-11-21": [
   "obra/superpowers",
   "firecrawl/firecrawl",
@@ -166,5 +154,17 @@
   "Infisical/infisical",
   "bitcoin/bitcoin",
   "Universidade-Livre/ciencia-da-computacao"
+ ],
+ "2026-12-07": [
+  "RinDig/icm-architect",
+  "Niko1221/Strata",
+  "jesdga95/basalt",
+  "ArnasDon/wacrm",
+  "jundot/omlx",
+  "BitterSecurity/Decepticon",
+  "thesysdev/openui",
+  "Infisical/infisical",
+  "unslothai/unsloth",
+  "bitcoin/bitcoin"
  ]
 }
