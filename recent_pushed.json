@@ -1,16 +1,4 @@
 {
- "2026-11-21": [
-  "obra/superpowers",
-  "firecrawl/firecrawl",
-  "XiaoYouChR/Ghost-Downloader-3",
-  "jingyaogong/minimind",
-  "toeverything/AFFiNE",
-  "nginx/nginx",
-  "openvinotoolkit/openvino",
-  "elementalsouls/Claude-BugHunter",
-  "mjmirza/app-store-compliance",
-  "zhouxiaoka/autoclip"
- ],
  "2026-11-22": [
   "firecrawl/firecrawl",
   "XiaoYouChR/Ghost-Downloader-3",
@@ -166,5 +154,17 @@
   "Infisical/infisical",
   "unslothai/unsloth",
   "bitcoin/bitcoin"
+ ],
+ "2026-12-08": [
+  "magnitudedev/magnitude",
+  "tt-a1i/archify",
+  "flectar/mail",
+  "jackwener/OpenCLI",
+  "thesysdev/openui",
+  "lukasz-madon/awesome-remote-job",
+  "Infisical/infisical",
+  "bitcoin/bitcoin",
+  "unslothai/unsloth",
+  "avelino/awesome-go"
  ]
 }
