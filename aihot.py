@@ -1,6 +1,6 @@
 """
 AI 日报 — AI HOT API 直发，零 LLM 零幻觉
-数据源: https://aihot.virxact.com
+数据源: https://aihot.news
 """
 import os
 import sys
@@ -17,40 +17,60 @@ SMTP_HOST = os.getenv("SMTP_HOST") or "smtp.gmail.com"
 SMTP_PORT = int(os.getenv("SMTP_PORT") or "465")
 
 BEIJING = timezone(timedelta(hours=8))
-API_DAILY = "https://aihot.virxact.com/api/public/daily"
-UA = "Mozilla/5.0 Chrome/124.0.0.0 Safari/537.36 aihot-skill/0.2.0"
+
+# 接口 2026-12 变更：/api/public/daily 已下线，改为 /api/v1/items
+# 站点 WAF 会按请求头放行，必须带完整浏览器头，否则返回 567
+API_ITEMS = "https://aihot.news/api/v1/items?window=24h&limit=20"
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                  "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Accept": "application/json, application/xml, text/xml, text/html, */*",
+    "Accept-Language": "zh-CN,zh;q=0.9",
+}
+
+CATEGORY_LABELS = {
+    "ai-models": "模型发布",
+    "ai-products": "AI 产品",
+    "industry": "行业动态",
+    "paper": "论文研究",
+    "tip": "实用技巧",
+    "opinion": "观点评论",
+}
+CATEGORY_ORDER = ["ai-models", "ai-products", "industry", "paper", "tip", "opinion"]
 
 
 def fetch_daily():
-    resp = requests.get(API_DAILY, headers={"User-Agent": UA}, timeout=30)
+    resp = requests.get(API_ITEMS, headers=HEADERS, timeout=30)
     resp.raise_for_status()
-    return resp.json()
+    return resp.json().get("items", [])
 
 
-def build_html(data):
-    today = datetime.now(BEIJING).strftime("%Y-%m-%d")
-    date_str = data.get("date", today)
-    lead = data.get("lead")
-    sections = data.get("sections", [])
+def build_html(items):
+    date_str = datetime.now(BEIJING).strftime("%Y-%m-%d")
 
     parts = [f"""<h2 style="color:#1a1a2e;margin:0 0 4px;">🤖 AI 日报 | {date_str}</h2>
-<p style="color:#999;font-size:12px;margin:0 0 16px;">来源: AI HOT (aihot.virxact.com) · 每日精选 AI 行业动态</p>
+<p style="color:#999;font-size:12px;margin:0 0 16px;">来源: AI HOT (aihot.news) · 过去 24 小时精选 · 共 {len(items)} 条</p>
 <hr style="border:1px solid #eee;">"""]
 
-    if lead and lead.get("title"):
-        parts.append(f'<p style="color:#555;font-size:14px;margin:12px 0;line-height:1.7;">📌 {lead["title"]}</p>')
+    grouped = {}
+    for item in items:
+        grouped.setdefault(item.get("category") or "other", []).append(item)
 
-    for section in sections:
-        label = section.get("label", "")
-        items = section.get("items", [])
-        if not items:
-            continue
-        parts.append(f'<h3 style="color:#1a1a2e;margin:20px 0 8px;border-left:4px solid #3498db;padding-left:10px;">{label}</h3>')
-        for item in items:
+    ordered = [c for c in CATEGORY_ORDER if c in grouped]
+    ordered += [c for c in grouped if c not in CATEGORY_ORDER]
+
+    for cat in ordered:
+        label = CATEGORY_LABELS.get(cat, "其他")
+        parts.append(
+            f'<h3 style="color:#1a1a2e;margin:20px 0 8px;border-left:4px solid #3498db;'
+            f'padding-left:10px;">{label}</h3>'
+        )
+        for item in grouped[cat]:
             title = item.get("title", "")
-            summary = item.get("summary", "")
-            url = item.get("sourceUrl", "")
-            source = item.get("sourceName", "")
+            summary = item.get("summary") or ""
+            links = item.get("links") or {}
+            url = links.get("original") or links.get("aihot") or ""
+            source = (item.get("source") or {}).get("name", "")
             url_html = f' <a href="{url}" style="color:#3498db;font-size:12px;">[链接]</a>' if url else ""
             source_html = f' <span style="color:#999;font-size:11px;">({source})</span>' if source else ""
             parts.append(f"""<div style="margin:10px 0 14px;padding:10px 14px;background:#f8f9fa;border-radius:6px;">
@@ -59,7 +79,7 @@ def build_html(data):
 </div>""")
 
     parts.append(f"""<br><hr style="border:1px solid #eee;">
-<p style="color:#999;font-size:12px;">每日 UTC 00:30 自动推送 · 数据来自 AI HOT API</p>""")
+<p style="color:#999;font-size:12px;">每日自动推送 · 数据来自 AI HOT API</p>""")
 
     return f"""<!DOCTYPE html>
 <html><head><meta charset="utf-8"></head>
@@ -88,13 +108,11 @@ def main():
             sys.exit(f"缺少环境变量: {var}")
 
     print("1/2 获取 AI 日报...")
-    data = fetch_daily()
-    sections_count = len(data.get("sections", []))
-    items_count = sum(len(s.get("items", [])) for s in data.get("sections", []))
-    print(f"  {sections_count} 个板块, {items_count} 条资讯")
+    items = fetch_daily()
+    print(f"  {len(items)} 条资讯")
 
     print("2/2 发送邮件...")
-    html = build_html(data)
+    html = build_html(items)
     send_email(html)
     print("Done!")
 
