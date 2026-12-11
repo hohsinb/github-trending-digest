@@ -1,16 +1,4 @@
 {
- "2026-11-23": [
-  "firecrawl/firecrawl",
-  "XiaoYouChR/Ghost-Downloader-3",
-  "toeverything/AFFiNE",
-  "jingyaogong/minimind",
-  "nginx/nginx",
-  "openvinotoolkit/openvino",
-  "elementalsouls/Claude-BugHunter",
-  "mjmirza/app-store-compliance",
-  "obra/superpowers",
-  "HKUDS/CLI-Anything"
- ],
  "2026-11-25": [
   "XiaoYouChR/Ghost-Downloader-3",
   "firecrawl/firecrawl",
@@ -166,5 +154,17 @@
   "XiaomingX/ai-money-maker-handbook",
   "elastic/elasticsearch",
   "rancher/rancher"
+ ],
+ "2026-12-11": [
+  "NousResearch/hermes-agent",
+  "koala73/worldmonitor",
+  "MiniMax-AI/minimax-code",
+  "forcedotcom/sf-skills",
+  "XiaomingX/ai-money-maker-handbook",
+  "zed-industries/gpui",
+  "langbot-app/LangBot",
+  "elastic/elasticsearch",
+  "hindsightai/hindsight",
+  "magnitudedev/magnitude"
  ]
 }
