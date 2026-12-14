@@ -1,16 +1,4 @@
 {
- "2026-11-25": [
-  "XiaoYouChR/Ghost-Downloader-3",
-  "firecrawl/firecrawl",
-  "jingyaogong/minimind",
-  "toeverything/AFFiNE",
-  "openvinotoolkit/openvino",
-  "nginx/nginx",
-  "elementalsouls/Claude-BugHunter",
-  "mjmirza/app-store-compliance",
-  "HKUDS/CLI-Anything",
-  "obra/superpowers"
- ],
  "2026-11-27": [
   "firecrawl/firecrawl",
   "XiaoYouChR/Ghost-Downloader-3",
@@ -166,5 +154,17 @@
   "elastic/elasticsearch",
   "hindsightai/hindsight",
   "magnitudedev/magnitude"
+ ],
+ "2026-12-14": [
+  "twobirdsfly/Hentai-Park",
+  "DietrichGebert/ponytail",
+  "cloudflare/security-audit-skill",
+  "AlexsJones/llmfit",
+  "KeygraphHQ/shannon",
+  "shiyu-coder/Kronos",
+  "abhinavxd/libredesk",
+  "MervinPraison/PraisonAI",
+  "antoniaci/blackbird",
+  "mksglu/context-mode"
  ]
 }
