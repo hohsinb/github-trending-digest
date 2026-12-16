@@ -1,16 +1,4 @@
 {
- "2026-11-27": [
-  "firecrawl/firecrawl",
-  "XiaoYouChR/Ghost-Downloader-3",
-  "jingyaogong/minimind",
-  "toeverything/AFFiNE",
-  "openvinotoolkit/openvino",
-  "nginx/nginx",
-  "elementalsouls/Claude-BugHunter",
-  "cathrynlavery/diagram-design",
-  "obra/superpowers",
-  "mjmirza/app-store-compliance"
- ],
  "2026-11-28": [
   "XiaoYouChR/Ghost-Downloader-3",
   "firecrawl/firecrawl",
@@ -166,5 +154,17 @@
   "MervinPraison/PraisonAI",
   "antoniaci/blackbird",
   "mksglu/context-mode"
+ ],
+ "2026-12-16": [
+  "heygen-com/hyperframes",
+  "horizon-rust/horizon",
+  "danieldaeschle/rusty-teams",
+  "openai/plugins",
+  "twobirdsfly/Hentai-Park",
+  "BitterSecurity/Decepticon",
+  "mksglu/context-mode",
+  "mattpocock/skills",
+  "NousResearch/hermes-agent",
+  "obra/superpowers"
  ]
 }
