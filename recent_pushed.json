@@ -1,16 +1,4 @@
 {
- "2026-12-01": [
-  "XiaoYouChR/Ghost-Downloader-3",
-  "firecrawl/firecrawl",
-  "jingyaogong/minimind",
-  "toeverything/AFFiNE",
-  "nginx/nginx",
-  "openvinotoolkit/openvino",
-  "elementalsouls/Claude-BugHunter",
-  "obra/superpowers",
-  "mjmirza/app-store-compliance",
-  "mvanhorn/last30days-skill"
- ],
  "2026-12-02": [
   "XiaoYouChR/Ghost-Downloader-3",
   "firecrawl/firecrawl",
@@ -166,5 +154,17 @@
   "lusor-ai/lusor",
   "agegr/pi-web",
   "opendatalab/MinerU"
+ ],
+ "2026-12-29": [
+  "thisnick/agent-wechat",
+  "opendatalab/MinerU",
+  "NVIDIA/warp",
+  "google/or-tools",
+  "Panniantong/Agent-Reach",
+  "Thysrael/Horizon",
+  "0x0funky/agent-sprite-forge",
+  "BitterSecurity/Decepticon",
+  "lusor-ai/lusor",
+  "sergebulaev/linkedin-skills"
  ]
 }
