@@ -1,16 +1,4 @@
 {
- "2026-12-02": [
-  "XiaoYouChR/Ghost-Downloader-3",
-  "firecrawl/firecrawl",
-  "jingyaogong/minimind",
-  "toeverything/AFFiNE",
-  "openvinotoolkit/openvino",
-  "nginx/nginx",
-  "elementalsouls/Claude-BugHunter",
-  "obra/superpowers",
-  "cathrynlavery/diagram-design",
-  "mjmirza/app-store-compliance"
- ],
  "2026-12-03": [
   "google-labs-code/stitch-skills",
   "firecrawl/firecrawl",
@@ -166,5 +154,17 @@
   "BitterSecurity/Decepticon",
   "lusor-ai/lusor",
   "sergebulaev/linkedin-skills"
+ ],
+ "2026-12-30": [
+  "pbakaus/impeccable",
+  "shinyobjectz/raea",
+  "infiniflow/ragflow",
+  "BitterSecurity/Decepticon",
+  "0x0funky/agent-sprite-forge",
+  "thisnick/agent-wechat",
+  "Panniantong/Agent-Reach",
+  "Thysrael/Horizon",
+  "mattpocock/skills",
+  "HeyPuter/everything"
  ]
 }
