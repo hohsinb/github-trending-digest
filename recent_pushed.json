@@ -1,16 +1,4 @@
 {
- "2026-12-03": [
-  "google-labs-code/stitch-skills",
-  "firecrawl/firecrawl",
-  "XiaoYouChR/Ghost-Downloader-3",
-  "jingyaogong/minimind",
-  "toeverything/AFFiNE",
-  "openvinotoolkit/openvino",
-  "nginx/nginx",
-  "elementalsouls/Claude-BugHunter",
-  "obra/superpowers",
-  "cathrynlavery/diagram-design"
- ],
  "2026-12-04": [
   "firecrawl/firecrawl",
   "XiaoYouChR/Ghost-Downloader-3",
@@ -166,5 +154,17 @@
   "Thysrael/Horizon",
   "mattpocock/skills",
   "HeyPuter/everything"
+ ],
+ "2026-12-31": [
+  "physicsdolphin/nv-uefi-unlocker",
+  "togg53192-cmd/jailbreaks",
+  "OpenBMB/VoxCPM",
+  "coreyhaines31/marketingskills",
+  "infiniflow/ragflow",
+  "firecrawl/firecrawl",
+  "opendatalab/MinerU",
+  "cursor/plugins",
+  "0x0funky/agent-sprite-forge",
+  "BitterSecurity/Decepticon"
  ]
 }
